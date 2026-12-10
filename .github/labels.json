@@ -1,0 +1,57 @@
+[
+  {
+    "name": "area: rendering",
+    "color": "1D76DB",
+    "description": "Host rendering and compatibility"
+  },
+  {
+    "name": "area: semantic",
+    "color": "5319E7",
+    "description": "Classification and boundary behavior"
+  },
+  {
+    "name": "area: accessibility",
+    "color": "0E8A16",
+    "description": "Contrast and non-color access"
+  },
+  {
+    "name": "area: adapter",
+    "color": "0052CC",
+    "description": "Optional renderer integrations"
+  },
+  {
+    "name": "area: research",
+    "color": "D4C5F9",
+    "description": "Experiments and proposals"
+  },
+  {
+    "name": "needs-reproduction",
+    "color": "FBCA04",
+    "description": "Evidence pending reproduction"
+  },
+  {
+    "name": "confirmed",
+    "color": "0E8A16",
+    "description": "Reproduced or verified with evidence"
+  },
+  {
+    "name": "blocked",
+    "color": "B60205",
+    "description": "External dependency or missing evidence"
+  },
+  {
+    "name": "enhancement",
+    "color": "A2EEEF",
+    "description": "Proposed improvement"
+  },
+  {
+    "name": "invalid-evidence",
+    "color": "D93F0B",
+    "description": "Evidence does not support claim"
+  },
+  {
+    "name": "area: commercial",
+    "color": "B54708",
+    "description": "Nonconfidential commercial contact request"
+  }
+]

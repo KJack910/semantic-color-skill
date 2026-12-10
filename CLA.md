@@ -1,0 +1,13 @@
+# Contributor licensing — proposed terms for legal review
+
+**NON-BINDING DRAFT. Do not treat submission, a checkbox, or a signed-off commit as acceptance. No CLA is currently operative.** A lawyer should review and approve the final agreement and a verifiable acceptance process before merging substantive contributions.
+
+Proposed parties: identified contributor and confirmed project rights holder. Each contributor retains ownership of their contribution. For each contribution expressly submitted and covered by an executed agreement, the proposed grant is non-exclusive, worldwide, royalty-free, perpetual and irrevocable to the extent permitted by law, covering reproduction, adaptation, distribution, public communication and sublicensing/relicensing under both the applicable community terms and separate commercial terms. The final text must identify contribution scope, effective date, parties, attribution, applicable law, and treatment of moral rights without purporting to waive inalienable rights. A patent grant, if desired, requires separate explicit drafting and approval; no patent grant is assumed. The contributor should confirm authority to grant rights, disclose third-party and AI-assisted material and obtain employer or other permission where needed. Define warranty/liability terms with counsel.
+
+A maintainer may not assume permission to relicense third-party work or a derivative containing material outside the contributor's rights. No exclusive assignment is requested. Contributors should understand that commercial sublicensing may occur without a share of revenue unless separately agreed.
+
+## Interim contribution policy
+
+Issues, discussions, minimal bug descriptions and suggestions do not require an executed CLA merely to participate. Obtain explicit permission before republishing substantial protected screenshots, data, text or patches as project assets. Substantive changes must not be merged until their applicable inbound rights are documented; if dual licensing cannot be secured, segregate or decline the patch. Record agreements privately; publish only consented attribution and necessary status, not signatures or personal data. A DCO sign-off alone is not a relicensing grant.
+
+Italiano: bozza non vincolante di CLA non esclusivo. Il contributore mantiene i propri diritti e, solo con accordo effettivo, concede i diritti necessari alla distribuzione e al rilicenziamento commerciale. Nessun CLA per la mera partecipazione; acquisire permessi per materiale protetto da incorporare. Non accettare PR sostanziali fino alla definizione dell'accordo e della procedura.

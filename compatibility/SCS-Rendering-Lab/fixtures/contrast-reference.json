@@ -1,0 +1,44 @@
+{
+  "concept": {
+    "hex": "#60A5FA",
+    "white": 2.54,
+    "black": 8.26,
+    "dark_202124": 6.33
+  },
+  "observation": {
+    "hex": "#4ADE80",
+    "white": 1.74,
+    "black": 12.05,
+    "dark_202124": 9.24
+  },
+  "hypothesis": {
+    "hex": "#FACC15",
+    "white": 1.53,
+    "black": 13.71,
+    "dark_202124": 10.51
+  },
+  "limitation": {
+    "hex": "#F87171",
+    "white": 2.77,
+    "black": 7.59,
+    "dark_202124": 5.82
+  },
+  "action": {
+    "hex": "#C4B5FD",
+    "white": 1.85,
+    "black": 11.38,
+    "dark_202124": 8.72
+  },
+  "improvement": {
+    "hex": "#FB923C",
+    "white": 2.26,
+    "black": 9.28,
+    "dark_202124": 7.11
+  },
+  "neutral": {
+    "hex": "#9CA3AF",
+    "white": 2.54,
+    "black": 8.27,
+    "dark_202124": 6.34
+  }
+}

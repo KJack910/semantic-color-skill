@@ -1,0 +1,13 @@
+Test integrato SCS (da eseguire dopo aver caricato RC3 in una chat nuova). Sostituisci FORMATO_SCELTO con la tecnica già verificata. Per HTML/LaTeX/ANSI, considerala una modalità sperimentale esplicitamente autorizzata per questa sola risposta; non alterare i contratti o il profilo persistente. Se non supportata, dichiaralo, non simulare supporto.
+
+Applica SCS a questo profilo completamente sostitutivo, senza ereditare ruoli o priorità predefiniti:
+- id: term; etichetta: Materiali; significato: nomi di materiali citati; target: parola o entità; colore: #2468D3; precedenza su claim.
+- id: claim; etichetta: Previsioni; significato: proposizioni che formulano una previsione incerta; target: proposizione; colore: #B54708.
+
+Formato: FORMATO_SCELTO. Annota il seguente testo esatto, conservando Markdown, punteggiatura, testo neutro e formula. Non riscriverlo e non introdurre altre categorie. Legenda separata dal corpo.
+
+Il rame potrebbe ridurre la resistenza. Il tavolo è vicino alla finestra.
+
+**Alluminio** e vetro sono disponibili. Calcolare \(x^2+1\).
+
+Fine.

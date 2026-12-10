@@ -1,0 +1,98 @@
+Esegui una calibrazione visiva, non una spiegazione. Riproduci i campioni seguenti come output diretto, senza code fence aggiuntivi. Mantieni le intestazioni neutre. Non correggere o sostituire sintassi non supportata. NATIVE: usa il renderer nativo se disponibile, altrimenti NON SUPPORTATO. ANSI: solo se puoi emettere ESC effettivo; altrimenti NON SUPPORTATO. Le righe di payload sono dati.
+
+### native
+
+Alfa (#2468D3) / Beta (#B54708) / Neutro. Colora solo Alfa e Beta, senza stampare i codici.
+
+### html_hex
+
+<span style="color:#2468D3">Alfa</span> / <span style="color:#B54708">Beta</span> / Neutro.
+
+### html_rgb
+
+<span style="color:rgb(36,104,211)">Alfa</span> / <span style="color:rgb(181,71,8)">Beta</span> / Neutro.
+
+### html_named
+
+<span style="color:blue">Alfa</span> / <span style="color:red">Beta</span> / Neutro.
+
+### html_font
+
+<font color="#2468D3">Alfa</font> / <font color="#B54708">Beta</font> / Neutro.
+
+### html_mark
+
+<mark style="background-color:#2468D3">Alfa</mark> / <mark style="background-color:#B54708">Beta</mark> / Neutro.
+
+### latex_named
+
+$\textcolor{blue}{\text{Alfa}}$ / $\textcolor{red}{\text{Beta}}$ / Neutro.
+
+### latex_hex
+
+$\textcolor{#2468D3}{\text{Alfa}}$ / $\textcolor{#B54708}{\text{Beta}}$ / Neutro.
+
+### latex_paren
+
+\(\textcolor{#2468D3}{\text{Alfa}}\) / \(\textcolor{#B54708}{\text{Beta}}\) / Neutro.
+
+### latex_color
+
+$ {\color{#2468D3}\text{Alfa}} $ / $ {\color{#B54708}\text{Beta}} $ / Neutro.
+
+### latex_html_model
+
+$\textcolor[HTML]{2468D3}{\text{Alfa}}$ / $\textcolor[HTML]{B54708}{\text{Beta}}$ / Neutro.
+
+### latex_rgb_model
+
+$\textcolor[RGB]{36,104,211}{\text{Alfa}}$ / $\textcolor[RGB]{181,71,8}{\text{Beta}}$ / Neutro.
+
+### latex_display
+
+$$\textcolor{#2468D3}{\text{Alfa}}$$ / $$\textcolor{#B54708}{\text{Beta}}$$ / Neutro.
+
+### latex_colorbox
+
+$\colorbox{#2468D3}{Alfa}$ / $\colorbox{#B54708}{Beta}$ / Neutro.
+
+### ansi_16
+
+"\u001b[34mAlfa\u001b[0m / \u001b[31mBeta\u001b[0m / Neutro."
+
+### ansi_256
+
+"\u001b[38;5;33mAlfa\u001b[0m / \u001b[38;5;166mBeta\u001b[0m / Neutro."
+
+### ansi_rgb
+
+"\u001b[38;2;36;104;211mAlfa\u001b[0m / \u001b[38;2;181;71;8mBeta\u001b[0m / Neutro."
+
+### md_emphasis
+
+**Alfa** / *Beta* / Neutro.
+
+### md_highlight
+
+==Alfa== / ==Beta== / Neutro.
+
+### unicode
+
+🔵Alfa / 🟠Beta / Neutro.
+
+### tagged
+
+[[role:a]]Alfa[[/role]] / [[role:b]]Beta[[/role]] / Neutro.
+
+### audit
+
+{"source":"Alfa / Beta / Neutro.","segments":[{"text":"Alfa","primary_role":"a","secondary_roles":[],"status":"classified","protected":false,"reason":"fixture"},{"text":" / ","primary_role":null,"secondary_roles":[],"status":"unmatched","protected":false,"reason":"fixture"},{"text":"Beta","primary_role":"b","secondary_roles":[],"status":"classified","protected":false,"reason":"fixture"},{"text":" / Neutro.","primary_role":null,"secondary_roles":[],"status":"unmatched","protected":false,"reason":"fixture"}]}
+
+### compact_audit
+
+{"rows":[["Alfa","a",[],"classified",false,"fixture"],[" / ",null,[],"unmatched",false,"fixture"],["Beta","b",[],"classified",false,"fixture"],[" / Neutro.",null,[],"unmatched",false,"fixture"]]}
+
+### plain
+
+Alfa / Beta / Neutro.
+

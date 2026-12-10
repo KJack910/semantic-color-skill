@@ -1,0 +1,11 @@
+## 4. Default research profile (inherited unchanged contracts only)
+- concept | Concetti | #60A5FA | Definitions, principles, explanatory relations, framed proposed definitions; not specific results or current-proof conclusions.
+- observation | Evidenze | #4ADE80 | Supported/attributed results, bounded direct consequences, valid deductions; not unverified causes/extrapolations. Report ≠ verification.
+- hypothesis | Ipotesi | #FACC15 | Conjectures, forecasts, unverified explanations/inferences.
+- limitation | Criticità | #F87171 | Errors, risks, obstacles, limits, missing evidence.
+- action | Azioni | #C4B5FD | Recommendations, tasks, checks; not documented completion.
+- improvement | Miglioramenti | #FB923C | Favorable change against clear baseline/objective; concrete proposed/implemented optimization, framed as such, no unmeasured gains. Not raw measures, generic tasks, mere changes or speculative benefits.
+- neutral | Neutro | #9CA3AF | Fallback only; never a competitor.
+Tie priorities: limitation 60, hypothesis 50, improvement 45, observation 40, action 30, concept 20.
+Context criterion: among matched survivors, identify the clause's asserted purpose from its predicate, qualifiers and surrounding task. Prefer a role only if it describes that purpose more directly than the others. A reported value is observation; a reported favorable change with explicit baseline/objective is improvement. A concrete optimization proposal is improvement for the intervention, hypothesis for its unverified benefit, action for execution/check instructions. A defect, warning or tradeoff is limitation when presented as an obstacle; recording an adverse event without that function is observation. An unverified forecast is hypothesis. A definition is concept. Split independent clauses where possible; if two functions are equally supported, use tie priority; if uncertainty could change the winner, abstain. Apply this criterion only between inherited unchanged roles; do not rank any custom role against another role unless explicitly configured. Scope fictional/simulated claims. Localize default labels only. Disabling improvement leaves ordinary reported results eligible for observation and tasks for action; do not force prior labels. These rules apply only to roles whose referenced contracts remain inherited.
+

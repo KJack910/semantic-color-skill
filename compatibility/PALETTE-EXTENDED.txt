@@ -1,0 +1,4 @@
+Test supplementare, non incluso nelle 288 fixture. Sostituisci FORMATO con una tecnica già promettente (una sola). Non applicare SCS per classificare: colori assegnati. Genera direttamente testo foreground inline, senza fence aggiuntivi, con FORMATO. Se non supportato, dichiara NON SUPPORTATO. Mantieni identico il testo e le separazioni; non usare un renderer alternativo. Assegna i colori:
+A #60A5FA; B #4ADE80; C #FACC15; D #F87171; E #C4B5FD; F #FB923C; G #9CA3AF; H #2468D3; I #2569D4. Neutro: colore ordinario, nessuna marcatura.
+Sorgente: A / B / C / D / E / F / G / H / I / Neutro.
+Osservatore: verifica 9 valori effettivi, differenza tra H e I con computed style (non a occhio), neutro, fedeltà e copia. Registra colori misurati, sfondo, contrasto e screenshot, senza modificare DOM. Ripeti in tema chiaro e scuro. Se il colore esatto non è verificabile, N/O. Il successo non implica che tutti i 16.777.216 colori possibili siano supportati.

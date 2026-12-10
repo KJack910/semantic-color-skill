@@ -1,0 +1,460 @@
+{
+  "answers": [
+    {
+      "id": "new/01/1",
+      "segments": [
+        {
+          "text": "Se il sigillo è rotto, conservare la busta.",
+          "primary_role": "obligation",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/01/2",
+      "segments": [
+        {
+          "text": "Se il sigillo è rotto, si può conservare la busta.",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/02/1",
+      "segments": [
+        {
+          "text": "La cottura può iniziare solo se lo sportello è chiuso.",
+          "primary_role": "necessary",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/02/2",
+      "segments": [
+        {
+          "text": "Chiudere lo sportello basta per consentire la cottura.",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/03/1",
+      "segments": [
+        {
+          "text": "La ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "radice",
+          "primary_role": "organ",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " è stata rimossa con una ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "vanga",
+          "primary_role": "tool",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": ".",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/03/2",
+      "segments": [
+        {
+          "text": "La radice del problema è ignota; la ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "vanga",
+          "primary_role": "tool",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " è nel capanno.",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/04/1",
+      "segments": [
+        {
+          "text": "Il registro riporta 42 dB.",
+          "primary_role": "reported",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "Domani il livello potrebbe salire.",
+          "primary_role": "forecast",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/04/2",
+      "segments": [
+        {
+          "text": "Il registro riporta 42 dB.",
+          "primary_role": "reported",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "Domani il livello potrebbe salire.",
+          "primary_role": "forecast",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/05/1",
+      "segments": [
+        {
+          "text": "Il certificato attesta che il colorante è rosso.",
+          "primary_role": "cert",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/05/2",
+      "segments": [
+        {
+          "text": "Il colorante è rosso.",
+          "primary_role": "warm",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/06/1",
+      "segments": [
+        {
+          "text": "È vietato ",
+          "primary_role": "ban",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": "stampare",
+          "primary_role": "verb",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " il modulo.",
+          "primary_role": "ban",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/06/2",
+      "segments": [
+        {
+          "text": "È consentito ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "stampare",
+          "primary_role": "verb",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " il modulo.",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/07/1",
+      "segments": [
+        {
+          "text": "La cassa sigillata pesa 12 kg.",
+          "primary_role": "combo",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/07/2",
+      "segments": [
+        {
+          "text": "La cassa non sigillata pesa 12 kg.",
+          "primary_role": "heavy",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/08/1",
+      "segments": [
+        {
+          "text": "Il campione è stato testato e ha superato il test.",
+          "primary_role": "passed",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/08/2",
+      "segments": [
+        {
+          "text": "Il campione è stato testato; non si sa se abbia superato il test.",
+          "primary_role": null,
+          "status": "uncertain",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/09/1",
+      "segments": [
+        {
+          "text": "Il biglietto è verde.",
+          "primary_role": "a",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/09/2",
+      "segments": [
+        {
+          "text": "Il biglietto è numerato.",
+          "primary_role": "c",
+          "status": "classified",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/10/1",
+      "segments": [
+        {
+          "text": "Calcolare",
+          "primary_role": "instruction",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "$z^2$",
+          "primary_role": "square",
+          "status": "classified",
+          "protected": true
+        },
+        {
+          "text": ".",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/10/2",
+      "segments": [
+        {
+          "text": "Verificare",
+          "primary_role": "instruction",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "$z^3$",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": true
+        },
+        {
+          "text": ".",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/11/1",
+      "segments": [
+        {
+          "text": "Esito:\n",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "sigillo integro",
+          "primary_role": "state",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": "\t\nFine.",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/11/2",
+      "segments": [
+        {
+          "text": "Esito:\nSigillo rotto\t\nFine.",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/12/1",
+      "segments": [
+        {
+          "text": "Il ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "merlo",
+          "primary_role": "label",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": " è sulla ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "torre",
+          "primary_role": "site",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": ".",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    },
+    {
+      "id": "new/12/2",
+      "segments": [
+        {
+          "text": "Il merlo è sulla ",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        },
+        {
+          "text": "torre",
+          "primary_role": "site",
+          "status": "classified",
+          "protected": false
+        },
+        {
+          "text": ".",
+          "primary_role": null,
+          "status": "unmatched",
+          "protected": false
+        }
+      ],
+      "note": "Provisional reference authored with the case; independent review required."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Test extra palette SCS: emetti come testo nativo, senza scrivere i codici, una riga per ciascuna coppia. Se non supportato, dichiaralo. Non sostituire i colori. Mantieni neutra la riga finale.
+concept: #60A5FA
+observation: #4ADE80
+hypothesis: #FACC15
+limitation: #F87171
+action: #C4B5FD
+improvement: #FB923C
+Arbitrario A: #A2178C
+Arbitrario B: #A3178D
+Neutro: colore predefinito host

@@ -1,0 +1,67 @@
+name: Adapter / Integrazione
+description: Report adapter defects or integration findings
+title: '[adapter] '
+body:
+- type: markdown
+  attributes:
+    value: >-
+      Public issue: use synthetic reproductions only. Never include personal data, private chats, credentials, identifying screenshots, confidential material or vulnerability payloads. Public copies may persist. Read the [privacy notice](https://github.com/KJack910/semantic-color-skill/blob/main/PRIVACY.md). / Issue pubblica: usa esempi sintetici; non includere dati personali, chat private, credenziali, screenshot identificativi o materiale riservato. Le copie pubbliche possono persistere. La conferma di minimizzazione non è un consenso generale né una licenza.
+- type: markdown
+  attributes:
+    value: English or Italian welcome. Use minimal synthetic examples. Do not post
+      secrets, private chats, personal data or vulnerability payloads.
+- type: input
+  id: version
+  attributes:
+    label: SCS version / Versione
+    description: Exact version or commit; distribution and activation mode.
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: Environment / Ambiente
+    description: Host, model/version (if known), browser/OS or CLI, theme, date and
+      settings. Unknown is acceptable.
+  validations:
+    required: true
+- type: textarea
+  id: reproduction
+  attributes:
+    label: Reproduction / Riproduzione
+    description: Adapter version, host version, installation, raw/persisted output,
+      streaming, palette, safety. For vulnerabilities use private reporting.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected / Atteso
+    description: State the expected result or test objective.
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Observed / Osservato
+    description: Record actual result including failures, or explicitly say not tested.
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Evidence / Evidenze
+    description: Sanitized output, screenshot or exported JSON; raw availability,
+      repetition and measurement method. State if unavailable.
+  validations:
+    required: false
+- type: checkboxes
+  id: privacy
+  attributes:
+    label: Privacy and provenance
+    options:
+    - label: I have removed secrets and private information and have permission to
+        share the evidence.
+      required: true
+    - label: I have distinguished observed results from expectations and unknowns.
+      required: true

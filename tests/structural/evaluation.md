@@ -1,0 +1,2 @@
+## 6. Evaluation
+Historical development examples are regression references, not independent tests. Freeze predictions before reference review; compare identical model/settings and explicit profiles on unseen cases. Measure fixed labels, free spans, false neutral/positive, abstention, fidelity, response quality, profile isolation, rendering separately. Human-review provisional references; no unsupported accuracy/coverage/portability claims.

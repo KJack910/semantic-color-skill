@@ -1,0 +1,93 @@
+path,license,review_status,reason
+.github/CODEOWNERS,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/ISSUE_TEMPLATE/accessibility.yml,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/ISSUE_TEMPLATE/adapter.yml,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/ISSUE_TEMPLATE/benchmark.yml,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/ISSUE_TEMPLATE/config.yml,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/ISSUE_TEMPLATE/rendering.yml,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/ISSUE_TEMPLATE/research.yml,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/ISSUE_TEMPLATE/semantic.yml,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/PULL_REQUEST_TEMPLATE.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/labels.json,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.github/workflows/checks.yml,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+.gitignore,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+AUTHORS.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+CHANGELOG.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+CITATION.cff,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+CLA.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+COMMERCIAL.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+CONTRIBUTING.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+COPYRIGHT.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+GOVERNANCE.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+LICENSE,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+LICENSES/DejaVu-2.37.txt,THIRD-PARTY,owner-attested,Upstream legal instrument; original terms preserved; not relicensed.
+LICENSES/GPL-3.0-only.txt,THIRD-PARTY,owner-attested,Upstream legal instrument; original terms preserved; not relicensed.
+LICENSES/README.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+LICENSING.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+MANIFEST.sha256,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+PRIVACY.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+PROVENANCE.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+README.it.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+README.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+SECURITY.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+SKILL-NOTICE.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+SKILL.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+THIRD_PARTY_NOTICES.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+TRADEMARK.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+adapters/README.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+assets/brand/readme-en.png,BRAND-RESERVED,owner-attested,Owner-attested permission; rights reserved to extent held; third-party notices and lawful uses unaffected; no trademark certification.
+assets/brand/readme-it.png,BRAND-RESERVED,owner-attested,Owner-attested permission; rights reserved to extent held; third-party notices and lawful uses unaffected; no trademark certification.
+assets/brand/scs-icon.png,BRAND-RESERVED,owner-attested,Owner-attested permission; rights reserved to extent held; third-party notices and lawful uses unaffected; no trademark certification.
+assets/brand/scs-logo.svg,BRAND-RESERVED,owner-attested,Owner-attested permission; rights reserved to extent held; third-party notices and lawful uses unaffected; no trademark certification.
+assets/brand/scs-logo.webp,BRAND-RESERVED,owner-attested,Owner-attested permission; rights reserved to extent held; third-party notices and lawful uses unaffected; no trademark certification.
+assets/brand/social-preview.png,BRAND-RESERVED,owner-attested,Owner-attested permission; rights reserved to extent held; third-party notices and lawful uses unaffected; no trademark certification.
+benchmarks/README.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+benchmarks/pilot/README.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+benchmarks/pilot/inputs.json,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+benchmarks/pilot/prepare.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+benchmarks/pilot/provisional-reference.json,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+benchmarks/pilot/requests/control-no-scs.json,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+benchmarks/pilot/review-template.json,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+benchmarks/pilot/score.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/HOST-SMOKE.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/PALETTE-EXTENDED.txt,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/README.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/SCS-Rendering-Lab/END-TO-END.txt,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/SCS-Rendering-Lab/PALETTE-NATIVE.txt,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/SCS-Rendering-Lab/QUICK-START.txt,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/SCS-Rendering-Lab/README.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/SCS-Rendering-Lab/fixtures/cases.json,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/SCS-Rendering-Lab/fixtures/contrast-reference.json,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/SCS-Rendering-Lab/fixtures/methods.json,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/STATUS.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/case.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/matrix.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/observations/empty-export.json,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/observations/environments.json,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/observations/matrix-empty.csv,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/observations/matrix-empty.json,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/observations/supplement-template.json,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/test_case.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+compatibility/test_matrix.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/architecture.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/branding.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/checks.json,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/examples.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/feedback-workflow.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/fixture-licensing.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/license-status.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/roadmap.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+docs/validation.md,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+licensing/file-map.csv,CC-BY-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+protocol/README.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+scripts/check.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+scripts/check_licensing.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+scripts/check_release_snapshot.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+skills/modular/semantic-color/NOTICE.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+skills/modular/semantic-color/SKILL.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+skills/modular/semantic-color/references/audit.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+skills/modular/semantic-color/references/default-profile.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+tests/structural/README.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+tests/structural/evaluation.md,CC-BY-NC-SA-4.0,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+tests/structural/test_validate.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.
+tests/structural/validate.py,GPL-3.0-only,owner-attested,Owner-attested rights and permission; scope applies on authorized public distribution; no independent title certification.

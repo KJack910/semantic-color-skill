@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private commercial inquiries / Richieste commerciali private
+    url: https://github.com/KJack910/semantic-color-skill/blob/main/COMMERCIAL.md
+    about: Do not post commercial or confidential details in public issues.
+  - name: Security reporting / Sicurezza
+    url: https://github.com/KJack910/semantic-color-skill/blob/main/SECURITY.md
+    about: Follow the private reporting procedure; no public vulnerability reports.
+  - name: Privacy and data rights / Privacy e diritti
+    url: https://github.com/KJack910/semantic-color-skill/blob/main/PRIVACY.md
+    about: Do not post requests concerning personal data in public issues.

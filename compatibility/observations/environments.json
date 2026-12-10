@@ -1,0 +1,74 @@
+[
+  {
+    "host": "ChatGPT web",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "chiaro"
+  },
+  {
+    "host": "ChatGPT web",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "scuro"
+  },
+  {
+    "host": "Claude web",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "chiaro"
+  },
+  {
+    "host": "Claude web",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "scuro"
+  },
+  {
+    "host": "Gemini web",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "chiaro"
+  },
+  {
+    "host": "Gemini web",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "scuro"
+  },
+  {
+    "host": "DeepSeek web",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "chiaro"
+  },
+  {
+    "host": "DeepSeek web",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "scuro"
+  },
+  {
+    "host": "Client locali",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "chiaro"
+  },
+  {
+    "host": "Client locali",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "scuro"
+  },
+  {
+    "host": "Terminali",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "chiaro"
+  },
+  {
+    "host": "Terminali",
+    "model": "DA DEFINIRE",
+    "platform": "DA DEFINIRE: browser/OS/versione host",
+    "theme": "scuro"
+  }
+]

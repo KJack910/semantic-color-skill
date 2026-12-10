@@ -1,0 +1,33 @@
+{
+  "environment": {
+    "host": null,
+    "model": null,
+    "platform": null,
+    "theme": null
+  },
+  "method": null,
+  "date": null,
+  "palette_extended": {
+    "status": "unknown",
+    "measured_colors": {},
+    "background": null,
+    "contrast": {},
+    "evidence": null
+  },
+  "end_to_end": {
+    "status": "unknown",
+    "membership": null,
+    "boundaries": null,
+    "source_integrity": null,
+    "formula_protection": null,
+    "native_or_tagged_fallback": null,
+    "evidence": null
+  },
+  "accessibility": {
+    "status": "unknown",
+    "non_color_channel": null,
+    "zoom_wrap_copy": null,
+    "evidence": null
+  },
+  "reviewer": null
+}

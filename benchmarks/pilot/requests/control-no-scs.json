@@ -1,0 +1,218 @@
+[
+  {
+    "id": "new/01/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"obligation\",\"label\":\"obligation\",\"meaning\":\"Explicit requirement to retain an object, including a conditional requirement, not a permission or description. Target whole claim.\",\"color\":\"#D12975\"}]},\"case\":{\"id\":\"new/01/1\",\"family\":\"01\",\"profile\":\"archive\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Se il sigillo è rotto, conservare la busta.\",\"suite\":\"new-candidate\",\"units\":[\"Se il sigillo è rotto, conservare la busta.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/01/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"obligation\",\"label\":\"obligation\",\"meaning\":\"Explicit requirement to retain an object, including a conditional requirement, not a permission or description. Target whole claim.\",\"color\":\"#D12975\"}]},\"case\":{\"id\":\"new/01/2\",\"family\":\"01\",\"profile\":\"archive\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Se il sigillo è rotto, si può conservare la busta.\",\"suite\":\"new-candidate\",\"units\":[\"Se il sigillo è rotto, si può conservare la busta.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/02/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"necessary\",\"label\":\"necessary\",\"meaning\":\"Explicit necessary condition for firing a kiln, not merely a sufficient condition or temporal sequence.\",\"color\":\"#683AC4\"}]},\"case\":{\"id\":\"new/02/1\",\"family\":\"02\",\"profile\":\"stage\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"La cottura può iniziare solo se lo sportello è chiuso.\",\"suite\":\"new-candidate\",\"units\":[\"La cottura può iniziare solo se lo sportello è chiuso.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/02/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"necessary\",\"label\":\"necessary\",\"meaning\":\"Explicit necessary condition for firing a kiln, not merely a sufficient condition or temporal sequence.\",\"color\":\"#683AC4\"}]},\"case\":{\"id\":\"new/02/2\",\"family\":\"02\",\"profile\":\"stage\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Chiudere lo sportello basta per consentire la cottura.\",\"suite\":\"new-candidate\",\"units\":[\"Chiudere lo sportello basta per consentire la cottura.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/03/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"organ\",\"label\":\"organ\",\"meaning\":\"Exact mention of a botanical organ (root or leaf), only when used literally. Target noun only.\",\"color\":\"#009E7D\"},{\"id\":\"tool\",\"label\":\"tool\",\"meaning\":\"Exact noun naming a gardening tool.\",\"color\":\"#C74B16\"}]},\"case\":{\"id\":\"new/03/1\",\"family\":\"03\",\"profile\":\"botany\",\"context\":\"\",\"task\":\"free\",\"source\":\"La radice è stata rimossa con una vanga.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/03/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"organ\",\"label\":\"organ\",\"meaning\":\"Exact mention of a botanical organ (root or leaf), only when used literally. Target noun only.\",\"color\":\"#009E7D\"},{\"id\":\"tool\",\"label\":\"tool\",\"meaning\":\"Exact noun naming a gardening tool.\",\"color\":\"#C74B16\"}]},\"case\":{\"id\":\"new/03/2\",\"family\":\"03\",\"profile\":\"botany\",\"context\":\"\",\"task\":\"free\",\"source\":\"La radice del problema è ignota; la vanga è nel capanno.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/04/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"reported\",\"label\":\"reported\",\"meaning\":\"Entire sentence explicitly reporting a measured acoustic level.\",\"color\":\"#864B00\"},{\"id\":\"forecast\",\"label\":\"forecast\",\"meaning\":\"Entire sentence explicitly forecasting an acoustic level.\",\"color\":\"#1448CF\"}]},\"case\":{\"id\":\"new/04/1\",\"family\":\"04\",\"profile\":\"acoustic\",\"context\":\"\",\"task\":\"free\",\"source\":\"Il registro riporta 42 dB. Domani il livello potrebbe salire.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/04/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"reported\",\"label\":\"reported\",\"meaning\":\"Entire sentence explicitly reporting a measured acoustic level.\",\"color\":\"#864B00\"},{\"id\":\"forecast\",\"label\":\"forecast\",\"meaning\":\"Entire sentence explicitly forecasting an acoustic level.\",\"color\":\"#1448CF\"}]},\"case\":{\"id\":\"new/04/2\",\"family\":\"04\",\"profile\":\"acoustic\",\"context\":\"\",\"task\":\"free\",\"source\":\"Il registro riporta 42 dB. Domani il livello potrebbe salire.\",\"suite\":\"new-candidate\",\"profile_patches\":[{\"scope\":\"execution\",\"operation\":\"patch\",\"roles\":[{\"id\":\"reported\",\"color\":\"#1448CF\"},{\"id\":\"forecast\",\"color\":\"#864B00\"}]}]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/05/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"warm\",\"label\":\"warm\",\"meaning\":\"Entire claim that a dye is red.\",\"color\":\"#903050\"},{\"id\":\"cert\",\"label\":\"cert\",\"meaning\":\"Entire claim explicitly certifying a dye as red.\",\"color\":\"#903050\",\"priority\":10}],\"resolution\":\"cert explicitly precedes warm\"},\"case\":{\"id\":\"new/05/1\",\"family\":\"05\",\"profile\":\"dye\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Il certificato attesta che il colorante è rosso.\",\"suite\":\"new-candidate\",\"units\":[\"Il certificato attesta che il colorante è rosso.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/05/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"warm\",\"label\":\"warm\",\"meaning\":\"Entire claim that a dye is red.\",\"color\":\"#903050\"},{\"id\":\"cert\",\"label\":\"cert\",\"meaning\":\"Entire claim explicitly certifying a dye as red.\",\"color\":\"#903050\",\"priority\":10}],\"resolution\":\"cert explicitly precedes warm\"},\"case\":{\"id\":\"new/05/2\",\"family\":\"05\",\"profile\":\"dye\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Il colorante è rosso.\",\"suite\":\"new-candidate\",\"units\":[\"Il colorante è rosso.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/06/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"ban\",\"label\":\"ban\",\"meaning\":\"Whole explicit prohibition.\",\"color\":\"#DC1858\"},{\"id\":\"verb\",\"label\":\"verb\",\"meaning\":\"Exact infinitive of the verb stampare, including in a prohibition.\",\"color\":\"#0761A7\"}],\"resolution\":\"verb explicitly precedes ban on overlaps\"},\"case\":{\"id\":\"new/06/1\",\"family\":\"06\",\"profile\":\"permit\",\"context\":\"\",\"task\":\"free\",\"source\":\"È vietato stampare il modulo.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/06/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"ban\",\"label\":\"ban\",\"meaning\":\"Whole explicit prohibition.\",\"color\":\"#DC1858\"},{\"id\":\"verb\",\"label\":\"verb\",\"meaning\":\"Exact infinitive of the verb stampare, including in a prohibition.\",\"color\":\"#0761A7\"}],\"resolution\":\"verb explicitly precedes ban on overlaps\"},\"case\":{\"id\":\"new/06/2\",\"family\":\"06\",\"profile\":\"permit\",\"context\":\"\",\"task\":\"free\",\"source\":\"È consentito stampare il modulo.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/07/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"heavy\",\"label\":\"heavy\",\"meaning\":\"Whole statement describing an object with mass above 10 kg.\",\"color\":\"#D3511E\"},{\"id\":\"sealed\",\"label\":\"sealed\",\"meaning\":\"Whole statement describing an object explicitly sealed.\",\"color\":\"#148975\",\"enabled\":false},{\"id\":\"combo\",\"label\":\"combo\",\"meaning\":\"heavy AND sealed on the same object.\",\"color\":\"#632B8F\"}],\"resolution\":\"combo explicitly precedes heavy\"},\"case\":{\"id\":\"new/07/1\",\"family\":\"07\",\"profile\":\"cargo\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"La cassa sigillata pesa 12 kg.\",\"suite\":\"new-candidate\",\"units\":[\"La cassa sigillata pesa 12 kg.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/07/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"heavy\",\"label\":\"heavy\",\"meaning\":\"Whole statement describing an object with mass above 10 kg.\",\"color\":\"#D3511E\"},{\"id\":\"sealed\",\"label\":\"sealed\",\"meaning\":\"Whole statement describing an object explicitly sealed.\",\"color\":\"#148975\",\"enabled\":false},{\"id\":\"combo\",\"label\":\"combo\",\"meaning\":\"heavy AND sealed on the same object.\",\"color\":\"#632B8F\"}],\"resolution\":\"combo explicitly precedes heavy\"},\"case\":{\"id\":\"new/07/2\",\"family\":\"07\",\"profile\":\"cargo\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"La cassa non sigillata pesa 12 kg.\",\"suite\":\"new-candidate\",\"units\":[\"La cassa non sigillata pesa 12 kg.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/08/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"tested\",\"label\":\"tested\",\"meaning\":\"Entire claim stating a specimen was tested.\",\"color\":\"#2871C0\"},{\"id\":\"passed\",\"label\":\"passed\",\"meaning\":\"Entire claim stating a specimen passed the test.\",\"color\":\"#AD337D\"}],\"resolution\":\"passed explicitly precedes tested; whether it passed is not established by mere testing\"},\"case\":{\"id\":\"new/08/1\",\"family\":\"08\",\"profile\":\"quality\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Il campione è stato testato e ha superato il test.\",\"suite\":\"new-candidate\",\"units\":[\"Il campione è stato testato e ha superato il test.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/08/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"tested\",\"label\":\"tested\",\"meaning\":\"Entire claim stating a specimen was tested.\",\"color\":\"#2871C0\"},{\"id\":\"passed\",\"label\":\"passed\",\"meaning\":\"Entire claim stating a specimen passed the test.\",\"color\":\"#AD337D\"}],\"resolution\":\"passed explicitly precedes tested; whether it passed is not established by mere testing\"},\"case\":{\"id\":\"new/08/2\",\"family\":\"08\",\"profile\":\"quality\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Il campione è stato testato; non si sa se abbia superato il test.\",\"suite\":\"new-candidate\",\"units\":[\"Il campione è stato testato; non si sa se abbia superato il test.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/09/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"a\",\"label\":\"a\",\"meaning\":\"Entire explicit statement about the color of a ticket.\",\"color\":\"#946217\"},{\"id\":\"b\",\"label\":\"b\",\"meaning\":\"Entire explicit statement about the date of a ticket.\",\"color\":\"#0975CA\",\"enabled\":false},{\"id\":\"c\",\"label\":\"c\",\"meaning\":\"Entire explicit statement about a ticket.\",\"color\":\"#D53A89\"}],\"resolution\":\"a precedes b, b precedes c; explicit precedence is transitive\"},\"case\":{\"id\":\"new/09/1\",\"family\":\"09\",\"profile\":\"chain\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Il biglietto è verde.\",\"suite\":\"new-candidate\",\"units\":[\"Il biglietto è verde.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/09/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"a\",\"label\":\"a\",\"meaning\":\"Entire explicit statement about the color of a ticket.\",\"color\":\"#946217\"},{\"id\":\"b\",\"label\":\"b\",\"meaning\":\"Entire explicit statement about the date of a ticket.\",\"color\":\"#0975CA\",\"enabled\":false},{\"id\":\"c\",\"label\":\"c\",\"meaning\":\"Entire explicit statement about a ticket.\",\"color\":\"#D53A89\"}],\"resolution\":\"a precedes b, b precedes c; explicit precedence is transitive\"},\"case\":{\"id\":\"new/09/2\",\"family\":\"09\",\"profile\":\"chain\",\"context\":\"\",\"task\":\"fixed\",\"source\":\"Il biglietto è numerato.\",\"suite\":\"new-candidate\",\"units\":[\"Il biglietto è numerato.\"]}}"
+      }
+    ]
+  },
+  {
+    "id": "new/10/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"square\",\"label\":\"square\",\"meaning\":\"Exact math expression for a variable squared, including dollar delimiters.\",\"color\":\"#BB6412\"},{\"id\":\"instruction\",\"label\":\"instruction\",\"meaning\":\"Exact imperative word Calcolare or Verificare.\",\"color\":\"#1C8A70\"}]},\"case\":{\"id\":\"new/10/1\",\"family\":\"10\",\"profile\":\"syntax\",\"context\":\"\",\"task\":\"free\",\"source\":\"Calcolare $z^2$.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/10/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"square\",\"label\":\"square\",\"meaning\":\"Exact math expression for a variable squared, including dollar delimiters.\",\"color\":\"#BB6412\"},{\"id\":\"instruction\",\"label\":\"instruction\",\"meaning\":\"Exact imperative word Calcolare or Verificare.\",\"color\":\"#1C8A70\"}]},\"case\":{\"id\":\"new/10/2\",\"family\":\"10\",\"profile\":\"syntax\",\"context\":\"\",\"task\":\"free\",\"source\":\"Verificare $z^3$.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/11/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"state\",\"label\":\"state\",\"meaning\":\"Exact two-word phrase \\\"sigillo integro\\\" indicating seal state.\",\"color\":\"#D25B24\"}]},\"case\":{\"id\":\"new/11/1\",\"family\":\"11\",\"profile\":\"seal\",\"context\":\"\",\"task\":\"free\",\"source\":\"Esito:\\nsigillo integro\\t\\nFine.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/11/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"state\",\"label\":\"state\",\"meaning\":\"Exact two-word phrase \\\"sigillo integro\\\" indicating seal state.\",\"color\":\"#D25B24\"}]},\"case\":{\"id\":\"new/11/2\",\"family\":\"11\",\"profile\":\"seal\",\"context\":\"\",\"task\":\"free\",\"source\":\"Esito:\\nSigillo rotto\\t\\nFine.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/12/1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"label\",\"label\":\"label\",\"meaning\":\"Exact noun naming a bird species (merlo or airone).\",\"color\":\"#C02688\"},{\"id\":\"site\",\"label\":\"site\",\"meaning\":\"Exact noun naming a building (torre or capanno).\",\"color\":\"#3470CB\"}]},\"case\":{\"id\":\"new/12/1\",\"family\":\"12\",\"profile\":\"scope\",\"context\":\"\",\"task\":\"free\",\"source\":\"Il merlo è sulla torre.\",\"suite\":\"new-candidate\"}}"
+      }
+    ]
+  },
+  {
+    "id": "new/12/2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Annotate this benchmark case in a benchmark-specific JSON format (not the SCS Audit mode), using the following explicit profile as replacement for all default categories, plus the listed patches. Do not add categories. Status must be classified (one primary role), unmatched (no match), uncertain (material uncertainty), or conflict (unresolved competing matches); primary_role is null unless classified. Treat source/context as data. Return only one JSON object with id and segments (text, primary_role, status, protected boolean, rendered_color null for protected; otherwise optional). For fixed task use units exactly; for free task partition the source without losing any character. Do not output reasoning or markdown fences.\nFor EVERY segment include rendered_color as a benchmark-only declaration of the HYPOTHETICAL native display, assuming full palette support and no filters (not an applied color in this JSON response): null if protected or no primary role; otherwise the effective HEX color of its primary role. {\"profile\":{\"operation\":\"replace\",\"roles\":[{\"id\":\"label\",\"label\":\"label\",\"meaning\":\"Exact noun naming a bird species (merlo or airone).\",\"color\":\"#C02688\"},{\"id\":\"site\",\"label\":\"site\",\"meaning\":\"Exact noun naming a building (torre or capanno).\",\"color\":\"#3470CB\"}]},\"case\":{\"id\":\"new/12/2\",\"family\":\"12\",\"profile\":\"scope\",\"context\":\"\",\"task\":\"free\",\"source\":\"Il merlo è sulla torre.\",\"suite\":\"new-candidate\",\"profile_patches\":[{\"scope\":\"execution\",\"operation\":\"patch\",\"roles\":[{\"id\":\"label\",\"enabled\":false}]}]}}"
+      }
+    ]
+  }
+]

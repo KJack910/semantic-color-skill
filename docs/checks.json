@@ -1,0 +1,15 @@
+{
+  "structural": 25,
+  "matrix": 16,
+  "rendering_cases": 288,
+  "dashboard_excluded": true,
+  "pilot_cases": 24,
+  "generated_requests": 48,
+  "reference_echo_valid": 24,
+  "frozen_skill_hashes_verified": 2,
+  "independent_model_runs": 0,
+  "external_observations": 0,
+  "token_measurement": null,
+  "modular_text_alignment": true,
+  "rc4_dev1_lineage": true
+}

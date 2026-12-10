@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use SCS, please cite this research preview and its exact version."
+title: "Semantic Color Skill (SCS)"
+type: software
+version: 2.0.0-rc.4
+authors:
+  - given-names: Leandro
+    family-names: Esposito
+    alias: KJack910

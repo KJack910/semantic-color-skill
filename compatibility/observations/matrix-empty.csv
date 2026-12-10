@@ -1,0 +1,289 @@
+host,model,platform,theme,method,label,channel,palette_range,status,cases_observed,cases_passing_repetitions,cases_total,runs,run_passes,run_failures,run_partial,run_incomplete,primary_candidate,remaining_checks
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+ChatGPT web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Claude web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Client locali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+DeepSeek web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Gemini web,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,chiaro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,native,Nativo host,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_hex,HTML span HEX,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_rgb,HTML span RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_named,HTML span nominale,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_font,HTML font legacy,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,html_mark,HTML mark CSS,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_named,LaTeX textcolor nominale $,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_hex,LaTeX textcolor HEX $,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_paren,LaTeX textcolor HEX \( \),foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_color,LaTeX color gruppo,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_html_model,LaTeX modello HTML,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_rgb_model,LaTeX modello RGB,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_display,LaTeX display $$,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,latex_colorbox,LaTeX colorbox,background,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_16,ANSI 16 colori,foreground,named,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_256,ANSI 256 colori,foreground,indexed,UNTESTED,0,0,12,0,0,0,0,0,False,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,ansi_rgb,ANSI RGB truecolor,foreground,arbitrary,UNTESTED,0,0,12,0,0,0,0,0,True,"palette multi-color, end-to-end, evidence review"
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_emphasis,Markdown bold/italic,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,md_highlight,Markdown ==highlight==,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,unicode,Indicatori Unicode,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,tagged,SCS Tagged,noncolor,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,audit,Audit JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,compact_audit,Audit compatto JSON,structured,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground
+Terminali,DA DEFINIRE,DA DEFINIRE: browser/OS/versione host,scuro,plain,Plain controllo,none,none,UNTESTED,0,0,12,0,0,0,0,0,False,not primary foreground

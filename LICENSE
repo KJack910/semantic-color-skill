@@ -1,0 +1,56 @@
+SCS — ROOT LICENSE NOTICE (C+)
+This notice applies upon authorized public distribution of this snapshot by
+its rights holder. Private circulation before such distribution does not
+activate a new public grant. Earlier valid grants are unaffected.
+
+Semantic Color Skill (SCS)
+Copyright (c) 2026 Leandro Esposito, for material in which he holds rights.
+
+This repository contains separately licensed components. The
+licensing/file-map.csv identifies the applicable license for each file.
+No single license applies indiscriminately to the entire repository.
+
+1. SEMANTIC CORE — CC-BY-NC-SA-4.0
+The core and related materials identified in the file map are
+licensed under Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International, to the extent of the licensor's rights.
+Official license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+Commercial permissions outside that grant may be negotiated separately:
+KJack910@protonmail.com (see COMMERCIAL.md).
+
+2. INDEPENDENT SOFTWARE — GPL-3.0-only
+The independent software identified in the approved file map is licensed
+under the GNU General Public License, version 3 only. Commercial use is
+permitted subject to the GPL. The complete license text is included at
+LICENSES/GPL-3.0-only.txt.
+Official text: https://www.gnu.org/licenses/gpl-3.0.txt
+
+3. INDEPENDENT DOCUMENTATION AND DATA — CC-BY-SA-4.0
+The independent documentation and data identified in the approved file map
+are licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+Official license: https://creativecommons.org/licenses/by-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode.en
+
+4. BRAND ASSETS AND THIRD-PARTY MATERIAL
+Brand artwork identified as BRAND-RESERVED in the file map is excluded from
+the above grants unless expressly marked otherwise. Rights in such artwork
+are reserved to the extent they exist. This does not restrict lawful use,
+including applicable exceptions, truthful attribution or nominative use.
+Third-party material and license instruments retain their own terms.
+Materials with unresolved permissions are not eligible for public release.
+See TRADEMARK.md and THIRD_PARTY_NOTICES.md.
+
+5. SCOPE AND INTERPRETATION
+The applicable official license text governs; this notice adds no restriction
+to the permissions it grants. Commercial permissions require a separate
+agreement only when the activity exercises a reserved right without another
+legal basis. No exclusive right to abstract ideas, independently developed
+implementations or ordinary generated model outputs is asserted. Creative
+Commons licenses do not grant patent or trademark rights; the GPL's own
+patent provisions remain unaffected. Existing valid grants and statutory
+exceptions are unaffected. No assurance of freedom to operate or third-party
+rights clearance is implied.
+
+Project: https://github.com/KJack910/semantic-color-skill
+Commercial contact: KJack910@protonmail.com

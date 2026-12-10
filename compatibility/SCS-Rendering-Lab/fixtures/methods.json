@@ -1,0 +1,122 @@
+{
+  "native": [
+    "Nativo host",
+    "foreground",
+    "arbitrary"
+  ],
+  "html_hex": [
+    "HTML span HEX",
+    "foreground",
+    "arbitrary"
+  ],
+  "html_rgb": [
+    "HTML span RGB",
+    "foreground",
+    "arbitrary"
+  ],
+  "html_named": [
+    "HTML span nominale",
+    "foreground",
+    "named"
+  ],
+  "html_font": [
+    "HTML font legacy",
+    "foreground",
+    "arbitrary"
+  ],
+  "html_mark": [
+    "HTML mark CSS",
+    "background",
+    "arbitrary"
+  ],
+  "latex_named": [
+    "LaTeX textcolor nominale $",
+    "foreground",
+    "named"
+  ],
+  "latex_hex": [
+    "LaTeX textcolor HEX $",
+    "foreground",
+    "arbitrary"
+  ],
+  "latex_paren": [
+    "LaTeX textcolor HEX \\( \\)",
+    "foreground",
+    "arbitrary"
+  ],
+  "latex_color": [
+    "LaTeX color gruppo",
+    "foreground",
+    "arbitrary"
+  ],
+  "latex_html_model": [
+    "LaTeX modello HTML",
+    "foreground",
+    "arbitrary"
+  ],
+  "latex_rgb_model": [
+    "LaTeX modello RGB",
+    "foreground",
+    "arbitrary"
+  ],
+  "latex_display": [
+    "LaTeX display $$",
+    "foreground",
+    "arbitrary"
+  ],
+  "latex_colorbox": [
+    "LaTeX colorbox",
+    "background",
+    "arbitrary"
+  ],
+  "ansi_16": [
+    "ANSI 16 colori",
+    "foreground",
+    "named"
+  ],
+  "ansi_256": [
+    "ANSI 256 colori",
+    "foreground",
+    "indexed"
+  ],
+  "ansi_rgb": [
+    "ANSI RGB truecolor",
+    "foreground",
+    "arbitrary"
+  ],
+  "md_emphasis": [
+    "Markdown bold/italic",
+    "noncolor",
+    "none"
+  ],
+  "md_highlight": [
+    "Markdown ==highlight==",
+    "noncolor",
+    "none"
+  ],
+  "unicode": [
+    "Indicatori Unicode",
+    "noncolor",
+    "none"
+  ],
+  "tagged": [
+    "SCS Tagged",
+    "noncolor",
+    "none"
+  ],
+  "audit": [
+    "Audit JSON",
+    "structured",
+    "none"
+  ],
+  "compact_audit": [
+    "Audit compatto JSON",
+    "structured",
+    "none"
+  ],
+  "plain": [
+    "Plain controllo",
+    "none",
+    "none"
+  ]
+}
