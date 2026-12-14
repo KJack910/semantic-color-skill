@@ -8,6 +8,7 @@ RC5 = ROOT / "skills/rc5"
 S = RC5 / "standalone/semantic-color/SKILL.md"
 M = RC5 / "modular/semantic-color/SKILL.md"
 G = RC5 / "gemini-web/semantic-color/SKILL.md"
+C = RC5 / "chatgpt/semantic-color/SKILL.md"
 
 class HostProfiles(unittest.TestCase):
     def test_same_profile_in_both_distributions(self):
@@ -25,18 +26,29 @@ class HostProfiles(unittest.TestCase):
     def test_gemini_preset_and_tagged_delimiter(self):
         generic = S.read_text(encoding="utf-8")
         gemini = G.read_text(encoding="utf-8")
-        self.assertIn('version: "2.0.0-rc.5-dev.4"', gemini)
+        self.assertIn('version: "2.0.0-rc.5-dev.5"', gemini)
         self.assertIn("## Distribution preset — Gemini Web (experimental)", gemini)
         self.assertIn("even if current host identity or visual capability cannot be independently established", gemini)
         self.assertIn("reported failure", gemini)
         self.assertEqual(generic.split("## 1. Scope and updates", 1)[1],
                          gemini.split("## 1. Scope and updates", 1)[1])
         self.assertNotIn("## Distribution preset", generic)
-        for path in (S, M, G):
+        for path in (S, M, G, C):
             self.assertIn("Always close every run with the literal [[/role]]", path.read_text(encoding="utf-8"))
 
+    def test_chatgpt_native_preference(self):
+        generic = S.read_text(encoding="utf-8")
+        chatgpt = C.read_text(encoding="utf-8")
+        self.assertIn('version: "2.0.0-rc.5-dev.5"', chatgpt)
+        self.assertIn("## Distribution preset — ChatGPT (native preference)", chatgpt)
+        self.assertIn("native presentation preference for the current chat, not a claim of native capability", chatgpt)
+        self.assertIn("Never automatically switch the ChatGPT preset to Gemini TeX", chatgpt)
+        self.assertIn("If native styling is unavailable or incompatible with the required source", chatgpt)
+        self.assertEqual(generic.split("## 1. Scope and updates", 1)[1],
+                         chatgpt.split("## 1. Scope and updates", 1)[1])
+
     def test_exact_source_gate_and_protected_syntax(self):
-        for path in (S, M, G):
+        for path in (S, M, G, C):
             text = path.read_text(encoding="utf-8")
             gate = text.split("- Exact-source fidelity gate", 1)[1].split("- Gemini experimental presentation:", 1)[0]
             for marker in ("takes priority over the Gemini preset", "For exact-source tasks, do not use gemini-inline-tex",
@@ -61,8 +73,8 @@ class HostProfiles(unittest.TestCase):
 
     def test_candidate_metadata_and_full_alignment(self):
         standalone, modular = (p.read_text(encoding="utf-8") for p in (S, M))
-        self.assertIn('version: "2.0.0-rc.5-dev.4"', standalone)
-        self.assertIn('version: "2.0.0-rc.5-dev.4"', modular)
+        self.assertIn('version: "2.0.0-rc.5-dev.5"', standalone)
+        self.assertIn('version: "2.0.0-rc.5-dev.5"', modular)
         refs = M.parent / "references"
         default = (refs / "default-profile.md").read_text(encoding="utf-8")
         audit = (refs / "audit.md").read_text(encoding="utf-8").removeprefix("## Audit formats\n")
