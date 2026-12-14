@@ -15,8 +15,9 @@ class HostProfiles(unittest.TestCase):
                 "### Host rendering profiles (RC5 development candidate)", 1
             )[1].split("Opt-in native/tagged filters", 1)[0]
         self.assertEqual(profile(S), profile(M))
-        for marker in ("auto (default)", "gemini-inline-tex", "explicitly permits experimental rendering",
+        for marker in ("auto (default)", "gemini-inline-tex", "select gemini-inline-tex by default", "No separate permission request", "permission revocation",
                        "reliable support", "Tagged, then Audit", "response-only override",
+                       "never embed real math inside textcolor", "at most one applicable legend", "Do not infer Gemini Web merely from Gemini model identity",
                        r"\small", r"\textsf", r"\allowbreak"):
             self.assertIn(marker, profile(S))
 
@@ -35,8 +36,8 @@ class HostProfiles(unittest.TestCase):
 
     def test_candidate_metadata_and_full_alignment(self):
         standalone, modular = (p.read_text(encoding="utf-8") for p in (S, M))
-        self.assertIn('version: "2.0.0-rc.5-dev.1"', standalone)
-        self.assertIn('version: "2.0.0-rc.5-dev.1"', modular)
+        self.assertIn('version: "2.0.0-rc.5-dev.2"', standalone)
+        self.assertIn('version: "2.0.0-rc.5-dev.2"', modular)
         refs = M.parent / "references"
         default = (refs / "default-profile.md").read_text(encoding="utf-8")
         audit = (refs / "audit.md").read_text(encoding="utf-8").removeprefix("## Audit formats\n")
