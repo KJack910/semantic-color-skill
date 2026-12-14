@@ -1,5 +1,10 @@
 # Changelog / Registro modifiche
 
+## 2.0.0-rc.5-dev.3 — Gemini Web distribution preset (development candidate)
+
+- A fresh-chat dev.2 report selected Tagged because client identity was unknown. Add a dedicated self-contained Gemini Web edition: explicit activation selects its target presentation without host detection, while genuine known native support, explicit preferences, incompatible host, revocation and failure fallback retain priority.
+- Clarify literal Tagged closing delimiter and source-preserving fallback. Retain the general standalone/modular editions and frozen RC4; the new preset requires fresh-chat validation.
+
 ## 2.0.0-rc.5-dev.2 — Gemini Web default (development candidate)
 
 - On identified Gemini Web, attempt the calibrated inline TeX profile on initial activation by default, without a second opt-in or prior confirmation. Genuine native support retains priority; unknown hosts remain conservative. Explicit preferences, revocation, failure fallback and protected syntax remain authoritative.
