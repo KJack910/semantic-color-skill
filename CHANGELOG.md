@@ -1,5 +1,11 @@
 # Changelog / Registro modifiche
 
+## 2.0.0-rc.5-dev.1 — Host Rendering Profiles (development candidate)
+
+- Add opt-in standalone and modular candidates, with automatic presentation selection, explicit experimental permission, environment-specific capability evidence and conservative fallback.
+- Incorporate the Gemini inline TeX visual workaround from PR #2 without changing semantic contracts or frozen RC4 files. Retain the RC4 default distribution and historical evidence.
+- Static distribution regression checks only; candidate model behavior and native/copy/rendering compatibility are not certified.
+
 ## 2.0.0-rc.4 — Public Research Preview
 - Align standalone and modular with RC4-dev.1: feasible correlated completions, disabled dependencies, exact-source priority over styling, reference-before-prediction review.
 - Record preliminary P03-WEB aggregate evidence and add a compact host interoperability protocol. No new empirical renderer or cross-host certification, no active license grant.
