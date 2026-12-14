@@ -25,7 +25,7 @@ class HostProfiles(unittest.TestCase):
     def test_gemini_preset_and_tagged_delimiter(self):
         generic = S.read_text(encoding="utf-8")
         gemini = G.read_text(encoding="utf-8")
-        self.assertIn('version: "2.0.0-rc.5-dev.3"', gemini)
+        self.assertIn('version: "2.0.0-rc.5-dev.4"', gemini)
         self.assertIn("## Distribution preset — Gemini Web (experimental)", gemini)
         self.assertIn("even if current host identity or visual capability cannot be independently established", gemini)
         self.assertIn("reported failure", gemini)
@@ -34,6 +34,17 @@ class HostProfiles(unittest.TestCase):
         self.assertNotIn("## Distribution preset", generic)
         for path in (S, M, G):
             self.assertIn("Always close every run with the literal [[/role]]", path.read_text(encoding="utf-8"))
+
+    def test_exact_source_gate_and_protected_syntax(self):
+        for path in (S, M, G):
+            text = path.read_text(encoding="utf-8")
+            gate = text.split("- Exact-source fidelity gate", 1)[1].split("- Gemini experimental presentation:", 1)[0]
+            for marker in ("takes priority over the Gemini preset", "For exact-source tasks, do not use gemini-inline-tex",
+                           "otherwise Tagged, then Audit", "does not change chat presentation preference",
+                           "Protected syntax isolation", "reproduce protected substrings verbatim",
+                           "never translate, verbalize, normalize", "outside semantic TeX wrappers",
+                           "inserted tags must be the only changes", "Do not claim a deterministic check"):
+                self.assertIn(marker, gate)
 
     def test_frozen_semantic_sections(self):
         for old, new in ((ROOT / "SKILL.md", S),
@@ -50,8 +61,8 @@ class HostProfiles(unittest.TestCase):
 
     def test_candidate_metadata_and_full_alignment(self):
         standalone, modular = (p.read_text(encoding="utf-8") for p in (S, M))
-        self.assertIn('version: "2.0.0-rc.5-dev.3"', standalone)
-        self.assertIn('version: "2.0.0-rc.5-dev.3"', modular)
+        self.assertIn('version: "2.0.0-rc.5-dev.4"', standalone)
+        self.assertIn('version: "2.0.0-rc.5-dev.4"', modular)
         refs = M.parent / "references"
         default = (refs / "default-profile.md").read_text(encoding="utf-8")
         audit = (refs / "audit.md").read_text(encoding="utf-8").removeprefix("## Audit formats\n")
