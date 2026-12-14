@@ -5,7 +5,7 @@
 ![Semantic Color Skill — spirale ASCII multicolore](assets/brand/readme-it.png)
 
 **Annotazione semantica programmabile per modelli linguistici.**  
-Anteprima pubblica di ricerca — **2.0.0-rc.4** (SCS 2.0 RC4). Sperimentale; non validata indipendentemente.
+Anteprima pubblica di ricerca — **2.0.0-rc.5** (SCS 2.0 RC5). Sperimentale; non validata indipendentemente.
 
 Fondatore e maintainer: **Leandro Esposito** ([KJack910](https://github.com/KJack910)).
 
@@ -27,20 +27,20 @@ Una risposta può contenere definizioni, risultati, incertezze, limiti e attivit
 
 ## Avvio rapido
 
-1. Apri [SKILL.md](SKILL.md) ([avviso di distribuzione](SKILL-NOTICE.md)). Caricalo tramite il meccanismo di skill/istruzioni del client oppure incollalo in una chat nuova e chiedi esplicitamente di applicare SCS. Il solo allegato non prova l'attivazione.
+1. Scegli una sola edizione RC5: [Standalone ChatGPT](skills/rc5/chatgpt/semantic-color/SKILL.md), [Standalone Gemini Web](skills/rc5/gemini-web/semantic-color/SKILL.md), [Standalone generale](SKILL.md) oppure [Modular](skills/modular/semantic-color/SKILL.md). Leggi l'[avviso di distribuzione](SKILL-NOTICE.md). Caricalo tramite il meccanismo di skill/istruzioni del client oppure incollalo in una chat nuova e chiedi esplicitamente di applicare SCS. Il solo allegato non prova l'attivazione.
 2. Chiedi: `Applica SCS a questa chat. Spiega la differenza tra correlazione e causalità utilizzando il profilo predefinito.`
 3. Se il colore non è supportato o il supporto è ignoto, chiedi: `Usa la modalità Tagged e conserva il testo originale.`
 4. Consulta [configurazione e test host](compatibility/HOST-SMOKE.md), poi prova [profili personalizzati ed esempi](docs/examples.md). Non servono script, chiavi API o un secondo modello per usare la standalone.
 
 Usa **una sola** distribuzione: [Standalone](SKILL.md), autosufficiente, oppure [Modular](skills/modular/semantic-color/SKILL.md), che richiede il recupero dei riferimenti da parte dell'host. La corrispondenza testuale è verificata; l'equivalenza comportamentale no.
 
-### RC5-dev.5 — anteprima dei profili di rendering
+### RC5 — profili di rendering (anteprima di ricerca)
 
-RC4 congelata rimane l'anteprima pubblica predefinita. Scegli **una sola** distribuzione RC5-dev.5: [Standalone Gemini Web](skills/rc5/gemini-web/semantic-color/SKILL.md) per una nuova conversazione Gemini Web, [Standalone ChatGPT](skills/rc5/chatgpt/semantic-color/SKILL.md) per la preferenza nativa, [Standalone generale](skills/rc5/standalone/semantic-color/SKILL.md) per la selezione portabile oppure [Modular](skills/rc5/modular/semantic-color/SKILL.md) se l'host può recuperare i riferimenti. Chiedi `Applica SCS a questa chat.` L'edizione Gemini Web incorpora il profilo di destinazione e prova inline TeX dalla prima risposta sostanziale, senza richiedere identificazione del client o un secondo consenso. L'edizione ChatGPT richiede colori di primo piano nativi dalla prima attivazione se disponibili nell'ambiente corrente; altrimenti usa il fallback senza sostituire TeX. Un test di capacità positivo riferito dall'utente non costituisce certificazione indipendente. Le edizioni generali mantengono il supporto nativo noto o il fallback prudenziale per host ignoti. L'annotazione a sorgente esatta usa il supporto nativo affidabile e senza perdita oppure il fallback portabile, non TeX sperimentale; la prosa generata mantiene il preset Gemini. Restano disponibili modalità esplicite, revoca e fallback. Il workaround Gemini è sperimentale, non supporto nativo effettivo. Copia esatta, RGB, streaming e portabilità indipendente non verificati. Vedi [test host](compatibility/HOST-SMOKE.md).
+RC5 è ora l'anteprima di ricerca principale. Le distribuzioni congelate [RC4 standalone](skills/rc4/standalone/semantic-color/SKILL.md) e [RC4 modulare](skills/rc4/modular/semantic-color/SKILL.md) rimangono disponibili per il confronto storico. Scegli **una sola** distribuzione RC5: [Standalone Gemini Web](skills/rc5/gemini-web/semantic-color/SKILL.md) per una nuova conversazione Gemini Web, [Standalone ChatGPT](skills/rc5/chatgpt/semantic-color/SKILL.md) per la preferenza nativa, [Standalone generale](skills/rc5/standalone/semantic-color/SKILL.md) per la selezione portabile oppure [Modular](skills/rc5/modular/semantic-color/SKILL.md) se l'host può recuperare i riferimenti. Chiedi `Applica SCS a questa chat.` L'edizione Gemini Web incorpora il profilo di destinazione e prova inline TeX dalla prima risposta sostanziale, senza richiedere identificazione del client o un secondo consenso. L'edizione ChatGPT richiede colori di primo piano nativi dalla prima attivazione se disponibili nell'ambiente corrente; altrimenti usa il fallback senza sostituire TeX. I test positivi di capacità nativa e prima attivazione riferiti dall'utente nella sessione ChatGPT testata non costituiscono certificazione indipendente. Le edizioni generali mantengono il supporto nativo noto o il fallback prudenziale per host ignoti. L'annotazione a sorgente esatta usa il supporto nativo affidabile e senza perdita oppure il fallback portabile, non TeX sperimentale; la prosa generata mantiene il preset Gemini. Restano disponibili modalità esplicite, revoca e fallback. Il workaround Gemini è sperimentale, non supporto nativo effettivo. Copia esatta, RGB, streaming e portabilità indipendente non verificati. Vedi [test host](compatibility/HOST-SMOKE.md). Per Markdown grezzo esatto, su richiesta usa una rappresentazione letterale: è stata osservata l'aggiunta di un parametro di tracciamento in un link esportato come cliccabile, mentre il controllo letterale è stato riferito riuscito.
 
 ### Compatibilità sperimentale
 
-Un piccolo test batch standalone su ChatGPT, Claude e Gemini ha esercitato Audit, Tagged e fallback. Tutte le sei risposte Tagged ricostruiscono il testo; restano lievi discrepanze sui confini semantici e sul newline. Colori nativi, skill installate, scadenze tra turni reali e caricamento modulare non verificati. [Risultati osservati e limiti](compatibility/STATUS.md).
+Un test storico batch RC4 standalone su ChatGPT, Claude e Gemini ha esercitato Audit, Tagged e fallback. Tutte le sei risposte Tagged ricostruiscono il testo; restano lievi discrepanze sui confini semantici e sul newline. Quel batch storico non ha verificato colori nativi, skill installate, scadenze tra turni reali o caricamento modulare. Le successive osservazioni qualitative RC5 sono riportate separatamente. [Risultati osservati e limiti](compatibility/STATUS.md).
 
 ### Esempio illustrativo, non risultato misurato
 
@@ -67,7 +67,7 @@ SCS definisce contratti semantici in linguaggio naturale, appartenenza ternaria 
 | Inviare issue riproducibili o patch | [Contribuire](CONTRIBUTING.md) |
 | Comprendere limiti e criteri di rilascio | [Validazione](docs/validation.md) · [Roadmap](docs/roadmap.md) |
 
-Il laboratorio comprende 24 tecniche × 12 strutture (288 casi), selettore locale dei campioni, aggregatore e prova estesa della palette. Il pilota semantico corrente contiene 24 casi provvisori e 48 richieste generabili su due configurazioni: RC4 e controllo senza SCS. Il materiale storico resta privato. Il distinto pilot sintetico P03-WEB ha registrato 21/24 per il controllo e 24/24 per RC3 e RC4-dev.1 su primario/stato/protezione; punteggio congiunto con secondari abilitati 19/24, 22/24 e 24/24. Tre batch in chat, non inferenze indipendenti per caso; nessuna attribuzione causale. [Evidenze e limiti](docs/validation.md). [Stato compatibilità](compatibility/STATUS.md) · [Stato validazione](docs/validation.md).
+Il laboratorio comprende 24 tecniche × 12 strutture (288 casi), selettore locale dei campioni, aggregatore e prova estesa della palette. Il pilota semantico corrente contiene 24 casi provvisori e 48 richieste generabili su due configurazioni: RC4 e controllo senza SCS. Le distribuzioni RC4 congelate sono archiviate pubblicamente in skills/rc4; il restante materiale storico resta privato. Il distinto pilot sintetico P03-WEB ha registrato 21/24 per il controllo e 24/24 per RC3 e RC4-dev.1 su primario/stato/protezione; punteggio congiunto con secondari abilitati 19/24, 22/24 e 24/24. Tre batch in chat, non inferenze indipendenti per caso; nessuna attribuzione causale. [Evidenze e limiti](docs/validation.md). [Stato compatibilità](compatibility/STATUS.md) · [Stato validazione](docs/validation.md).
 
 Test facoltativi offline, Python 3.10+:
 

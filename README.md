@@ -5,7 +5,7 @@
 ![Semantic Color Skill — multicolor ASCII spiral](assets/brand/readme-en.png)
 
 **Programmable semantic annotation for large language models.**  
-Public research preview — **2.0.0-rc.4** (SCS 2.0 RC4). Experimental; not independently validated.
+Public research preview — **2.0.0-rc.5** (SCS 2.0 RC5). Experimental; not independently validated.
 
 Founding creator and lead maintainer: **Leandro Esposito** ([KJack910](https://github.com/KJack910)).
 
@@ -27,20 +27,20 @@ A response can contain definitions, findings, uncertainty, limitations and propo
 
 ## Quick start
 
-1. Open [SKILL.md](SKILL.md) with its [distribution notice](SKILL-NOTICE.md). Load it into your client's supported skill/instruction mechanism, or paste its text into a new conversation and explicitly ask to apply SCS. A file upload alone does not establish activation.
+1. Choose one RC5 edition: [ChatGPT Standalone](skills/rc5/chatgpt/semantic-color/SKILL.md), [Gemini Web Standalone](skills/rc5/gemini-web/semantic-color/SKILL.md), [general Standalone](SKILL.md), or [Modular](skills/modular/semantic-color/SKILL.md). Read its [distribution notice](SKILL-NOTICE.md). Load it into your client's supported skill/instruction mechanism, or paste its text into a new conversation and explicitly ask to apply SCS. A file upload alone does not establish activation.
 2. Ask: `Apply SCS for this chat. Explain the difference between correlation and causation using the default profile.`
 3. If colors are not supported or known, use Tagged: `Use Tagged mode, with the original wording preserved.`
 4. See [host setup and smoke test](compatibility/HOST-SMOKE.md), then try [custom profiles and examples](docs/examples.md). You do not need a script, API key or separate model to use the standalone skill.
 
 Use **one** distribution at a time: [Standalone](SKILL.md) contains all instructions; [Modular](skills/modular/semantic-color/SKILL.md) needs an environment that can retrieve its reference files. Their shared text has been checked; their behavioral equivalence is unproven.
 
-### RC5-dev.5 — host-rendering preview
+### RC5 — host rendering (research preview)
 
-The frozen RC4 remains the default public research preview. Choose **one** RC5-dev.5 distribution: [Gemini Web Standalone](skills/rc5/gemini-web/semantic-color/SKILL.md) for a fresh Gemini Web conversation, [ChatGPT Standalone](skills/rc5/chatgpt/semantic-color/SKILL.md) for a native styling preference, [general Standalone](skills/rc5/standalone/semantic-color/SKILL.md) for portable host selection, or [Modular](skills/rc5/modular/semantic-color/SKILL.md) when reference loading is supported. Ask `Apply SCS for this chat.` The Gemini Web edition embeds the intended presentation target and attempts inline TeX on the first substantive answer, without requiring the model to identify its client or a second opt-in. The ChatGPT edition requests genuine inline foreground colors on first activation when the current environment supports them; otherwise it falls back, without substituting TeX. A user-reported positive standalone capability probe is not independent certification. The general editions prefer verified native support or conservative fallback when the host is unknown. Exact-source annotation uses reliable lossless native rendering or the portable fallback, not experimental TeX; newly composed prose retains the Gemini preset. Explicit modes, revocation and failure fallback remain available. The Gemini workaround is experimental, not genuine native foreground support. Exact copy, RGB, streaming and independent portability remain unverified. See [host tests](compatibility/HOST-SMOKE.md).
+RC5 is now the primary research preview. The exact frozen [RC4 standalone](skills/rc4/standalone/semantic-color/SKILL.md) and [RC4 modular](skills/rc4/modular/semantic-color/SKILL.md) remain available for historical comparison. Choose **one** RC5 distribution: [Gemini Web Standalone](skills/rc5/gemini-web/semantic-color/SKILL.md) for a fresh Gemini Web conversation, [ChatGPT Standalone](skills/rc5/chatgpt/semantic-color/SKILL.md) for a native styling preference, [general Standalone](skills/rc5/standalone/semantic-color/SKILL.md) for portable host selection, or [Modular](skills/rc5/modular/semantic-color/SKILL.md) when reference loading is supported. Ask `Apply SCS for this chat.` The Gemini Web edition embeds the intended presentation target and attempts inline TeX on the first substantive answer, without requiring the model to identify its client or a second opt-in. The ChatGPT edition requests genuine inline foreground colors on first activation when the current environment supports them; otherwise it falls back, without substituting TeX. User-reported native capability and first-activation tests are positive in the tested ChatGPT session; they are not independent certification. The general editions prefer verified native support or conservative fallback when the host is unknown. Exact-source annotation uses reliable lossless native rendering or the portable fallback, not experimental TeX; newly composed prose retains the Gemini preset. Explicit modes, revocation and failure fallback remain available. The Gemini workaround is experimental, not genuine native foreground support. Exact copy, RGB, streaming and independent portability remain unverified. See [host tests](compatibility/HOST-SMOKE.md). For exact raw Markdown, use a literal source representation when requested: a clickable-link export was observed to add a tracking parameter, while the literal Markdown control was reported successful.
 
 ### Experimental compatibility
 
-A small standalone text batch on ChatGPT, Claude and Gemini exercised Audit, Tagged and fallback. All six Tagged outputs reconstructed the source; small boundary and newline discrepancies remain. Native foreground colors, installed skills, real multi-turn expiry and modular loading were not verified. See [observed results and limits](compatibility/STATUS.md).
+A historical RC4 standalone text batch on ChatGPT, Claude and Gemini exercised Audit, Tagged and fallback. All six Tagged outputs reconstructed the source; small boundary and newline discrepancies remain. That historical batch did not verify native foreground colors, installed skills, real multi-turn expiry or modular loading. Later RC5 qualitative host observations are reported separately. See [observed results and limits](compatibility/STATUS.md).
 
 ### Example (illustrative, not a measured model output)
 
@@ -57,6 +57,7 @@ flowchart LR
     A[User semantic profile] --> B[Answering LLM + SCS]
     B --> C[Semantic annotation]
     C --> D[Native if supported]
+    C --> G[Gemini Web experimental profile]
     C --> E[Tagged / Audit / Plain]
     E -. optional .-> F[Deterministic adapter]
 ```
@@ -74,7 +75,7 @@ SCS provides natural-language semantic contracts, three-valued membership and co
 | Share a reproducible issue or patch | [Contributing](CONTRIBUTING.md) |
 | Understand limitations and release gates | [Validation](docs/validation.md) · [Roadmap](docs/roadmap.md) |
 
-The rendering lab contains 24 techniques × 12 structures (288 cases), an offline fixture selector, an aggregation tool and an extended palette test. The current semantic pilot contains 24 provisional cases, with 48 requests generated on demand across RC4 and a no-SCS control. Historical material is retained privately. The separate P03-WEB synthetic logic pilot recorded 21/24 control and 24/24 each RC3 and RC4-dev.1 on primary/status/protection; joint enabled-secondary scores were 19/24, 22/24 and 24/24. Three single-chat batches, not independent per-case runs; no causal claim. See [evidence and limitations](docs/validation.md). See [compatibility status](compatibility/STATUS.md) and [validation status](docs/validation.md).
+The rendering lab contains 24 techniques × 12 structures (288 cases), an offline fixture selector, an aggregation tool and an extended palette test. The current semantic pilot contains 24 provisional cases, with 48 requests generated on demand across RC4 and a no-SCS control. Frozen RC4 distributions remain publicly archived in skills/rc4; other historical material is retained privately. The separate P03-WEB synthetic logic pilot recorded 21/24 control and 24/24 each RC3 and RC4-dev.1 on primary/status/protection; joint enabled-secondary scores were 19/24, 22/24 and 24/24. Three single-chat batches, not independent per-case runs; no causal claim. See [evidence and limitations](docs/validation.md). See [compatibility status](compatibility/STATUS.md) and [validation status](docs/validation.md).
 
 Run the optional offline checks with Python 3.10+:
 

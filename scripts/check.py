@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (c) 2026 Leandro Esposito, to the extent of rights held.
 # For authorized public distribution; see root LICENSE and LICENSES/GPL-3.0-only.txt.
-"""Offline current-RC4 distribution checks. No model calls."""
+"""Offline RC5 distribution and frozen RC4 lineage checks. No model calls."""
 import hashlib,json,re,subprocess,sys,runpy
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -11,7 +11,7 @@ def check():
         p=subprocess.run([sys.executable,'-m','unittest','discover','-v'],cwd=ROOT/folder,capture_output=True,text=True)
         print(p.stdout+p.stderr); assert p.returncode==0,name
         report[name]=int(re.search(r'Ran (\d+) tests?',p.stderr).group(1))
-    hashes={'SKILL.md':'e278233c91deb0206e80c7b52c5108911ec3c04c30be985b79dffe49e728a110','skills/modular/semantic-color/SKILL.md':'42d0c8cc6d70cb5c5e50a65ebc5f64f6dd1019f8f30b56eb96cea01c8a67d1c9'}
+    hashes={'skills/rc4/standalone/semantic-color/SKILL.md':'e278233c91deb0206e80c7b52c5108911ec3c04c30be985b79dffe49e728a110','skills/rc4/modular/semantic-color/SKILL.md':'42d0c8cc6d70cb5c5e50a65ebc5f64f6dd1019f8f30b56eb96cea01c8a67d1c9'}
     staged_metadata="metadata:\n  author: \"Leandro Esposito\"\n  version: \"2.0.0-rc.4\"\n  proposed-license: \"CC-BY-NC-SA-4.0\"\n  license-status: \"final-form-review-not-activated\"\n"
     public_metadata=staged_metadata.replace('  proposed-license: "CC-BY-NC-SA-4.0"\n  license-status: "final-form-review-not-activated"\n','  license: "CC-BY-NC-SA-4.0"\n')
     for path,expected in hashes.items():
@@ -19,9 +19,9 @@ def check():
         block=public_metadata.encode('utf-8')
         assert raw.count(block)==1 and raw.split(b'\n---\n',1)[0].endswith(block.rstrip(b'\n')),path
         assert hashlib.sha256(raw.replace(block,b'',1)).hexdigest()==expected,path
-    standalone=(ROOT/'SKILL.md').read_bytes().decode('utf-8')
-    modular=(ROOT/'skills/modular/semantic-color/SKILL.md').read_bytes().decode('utf-8')
-    refs=ROOT/'skills/modular/semantic-color/references'
+    standalone=(ROOT/'skills/rc4/standalone/semantic-color/SKILL.md').read_bytes().decode('utf-8')
+    modular=(ROOT/'skills/rc4/modular/semantic-color/SKILL.md').read_bytes().decode('utf-8')
+    refs=ROOT/'skills/rc4/modular/semantic-color/references'
     default=(refs/'default-profile.md').read_bytes().decode('utf-8')
     audit=(refs/'audit.md').read_bytes().decode('utf-8').removeprefix('## Audit formats\n')
     body=standalone[standalone.index('## 1. Scope'):].split('## 6. Evaluation',1)[0].rstrip()
@@ -31,6 +31,11 @@ def check():
     assert hashlib.sha256(dev.encode()).hexdigest()=='53e05ab8bfb0cb6f0f771c259000a0e01c381e08e652876b0dd4751f2f6b6c09'
     report['modular_text_alignment']=True
     report['rc4_dev1_lineage']=True
+    assert (ROOT/'SKILL.md').read_bytes()==(ROOT/'skills/rc5/standalone/semantic-color/SKILL.md').read_bytes()
+    assert (ROOT/'skills/modular/semantic-color/SKILL.md').read_bytes()==(ROOT/'skills/rc5/modular/semantic-color/SKILL.md').read_bytes()
+    for name in ('default-profile.md','audit.md'):
+        assert (ROOT/'skills/modular/semantic-color/references'/name).read_bytes()==(ROOT/'skills/rc5/modular/semantic-color/references'/name).read_bytes()
+    report['rc5_primary_entrypoints']=True
     lab=ROOT/'compatibility/SCS-Rendering-Lab'
     cases=json.loads((lab/'fixtures/cases.json').read_text(encoding='utf-8'))
     assert len(cases)==len({c['id'] for c in cases})==288
@@ -38,6 +43,7 @@ def check():
     assert not (lab/'Rendering-Lab.html').exists()  # withheld pending review
     assert all(isinstance(c['prompt'],str) and c['prompt'] for c in cases)
     pilot=ROOT/'benchmarks/pilot'; a,b=runpy.run_path(str(pilot/'prepare.py'))['prepare']()
+    assert all(x['messages'][0]['content']==standalone for x in b), 'historical RC4 pilot source'
     assert len(a)==len(b)==24 and all(x['id']==y['id'] and x['messages']==y['messages'][1:] for x,y in zip(a,b))
     data=json.loads((pilot/'inputs.json').read_text(encoding='utf-8')); refs=json.loads((pilot/'provisional-reference.json').read_text(encoding='utf-8'))
     assert {r['id'] for r in a}=={c['id'] for c in data['cases']}

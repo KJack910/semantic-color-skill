@@ -1,5 +1,12 @@
 # Changelog / Registro modifiche
 
+## 2.0.0-rc.5 — Adaptive Host Rendering (Public Research Preview)
+
+- Promote the tested RC5-dev.5 presentation policy to the primary standalone and modular distributions, with dedicated Gemini Web and ChatGPT editions. Preserve the exact frozen RC4 files and keep historical RC4 pilot inputs pinned to that archive.
+- Retain the experimental Gemini inline TeX profile, genuine native ChatGPT preference, exact-source fidelity gate and Tagged/Audit/Plain fallback. No change to the inherited semantic engine.
+- User-reported Gemini and ChatGPT functional checks were successful, including fresh activation, fallback/restoration, and literal Markdown URL control. The clickable-link export discrepancy remains a documented limitation; exact RGB, byte-exact clipboard fidelity, accessibility, independent accuracy and universal compatibility are not certified.
+- Update distribution notices, citation, checks and manifest; this version is a research release candidate, not a stable certification.
+
 ## 2.0.0-rc.5-dev.5 — ChatGPT native preference (development candidate)
 
 - Add a dedicated ChatGPT standalone distribution that requests genuine inline foreground styling on first activation where supported, otherwise portable fallback. No TeX substitution, invented renderer or universal capability claim.
