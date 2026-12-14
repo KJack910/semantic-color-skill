@@ -34,9 +34,9 @@ Una risposta può contenere definizioni, risultati, incertezze, limiti e attivit
 
 Usa **una sola** distribuzione: [Standalone](SKILL.md), autosufficiente, oppure [Modular](skills/modular/semantic-color/SKILL.md), che richiede il recupero dei riferimenti da parte dell'host. La corrispondenza testuale è verificata; l'equivalenza comportamentale no.
 
-### RC5-dev.2 — anteprima dei profili di rendering
+### RC5-dev.3 — anteprima dei profili di rendering
 
-RC4 congelata rimane l'anteprima pubblica predefinita. Carica **una sola** candidata RC5-dev.2: [Standalone](skills/rc5/standalone/semantic-color/SKILL.md) oppure [Modular](skills/rc5/modular/semantic-color/SKILL.md). Chiedi `Applica SCS a questa chat.` Su Gemini Web identificato, la candidata prova direttamente il profilo sperimentale inline TeX dalla prima risposta sostanziale, senza consenso aggiuntivo o turno di calibrazione. Se l'host è ignoto, identificalo esplicitamente (es. `Sto usando Gemini Web. Applica SCS a questa chat.`). Restano disponibili la scelta esplicita, la revoca del permesso sperimentale e il fallback. Non è supporto cromatico nativo effettivo; copia esatta, RGB, streaming e portabilità indipendente non verificati. Vedi [test host](compatibility/HOST-SMOKE.md). Nessun runtime o API aggiuntivi.
+RC4 congelata rimane l'anteprima pubblica predefinita. Scegli **una sola** distribuzione RC5-dev.3: [Standalone Gemini Web](skills/rc5/gemini-web/semantic-color/SKILL.md) per una nuova conversazione Gemini Web, [Standalone generale](skills/rc5/standalone/semantic-color/SKILL.md) per la selezione portabile oppure [Modular](skills/rc5/modular/semantic-color/SKILL.md) se l'host può recuperare i riferimenti. Chiedi `Applica SCS a questa chat.` L'edizione Gemini Web incorpora il profilo di destinazione e prova inline TeX dalla prima risposta sostanziale, senza richiedere identificazione del client o un secondo consenso. Le edizioni generali mantengono il supporto nativo noto o il fallback prudenziale per host ignoti. Restano disponibili modalità esplicite, revoca e fallback. Il workaround Gemini è sperimentale, non supporto nativo effettivo. Copia esatta, RGB, streaming e portabilità indipendente non verificati. Vedi [test host](compatibility/HOST-SMOKE.md).
 
 ### Compatibilità sperimentale
 
