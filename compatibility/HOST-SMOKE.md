@@ -28,3 +28,49 @@ Test standalone first. Separately test modular only where the host actually retr
 Record pass/fail/unsupported/unknown per item; keep raw responses private, with sanitized screenshots if needed. No invented measurements. Report only tested host/model/loading combinations.
 
 Italiano: usare una chat nuova per piattaforma, conservare gli output e non confondere attivazione, semantica, rendering e fallback. Un fallback corretto non dimostra colore nativo.
+
+## Gemini web: inline prose rendering workaround (experimental)
+
+Tracking: [issue #1](https://github.com/KJack910/semantic-color-skill/issues/1). A visual report dated 14 December 2026 showed colored text with a math-like typeface, detached punctuation and apparent right-edge overflow. Raw output, DOM, host/model version and copy fidelity were not available. The use of a math renderer is a plausible explanation, not a confirmed root cause.
+
+### Opt-in host instruction (copy after activating RC4)
+
+> Apply this rendering constraint only in this chat on Gemini web. Preserve SCS membership, role IDs, precedence, palette and exact source text. For ordinary prose, do not use LaTeX math delimiters, display equations, math-font commands or mathematical boxes as substitutes for inline foreground styling. Use genuine inline foreground formatting only when it is supported and has passed the text-flow, wrapping, punctuation, copy and color checks in this environment. If inline HTML spans are verified by the user for this environment, emit one maximal same-role span per run within the original paragraph, with the original punctuation and whitespace in their original positions. Do not insert hard line breaks, blank lines, nonbreaking spaces or new punctuation at color transitions. Keep real Markdown, mathematics, links, citations and code protected as required by RC4. If inline rendering is unknown or fails, use Tagged with one brief notice; use Audit if Tagged is incompatible, then Plain if necessary. Do not claim native color support from a math-color demo. Do not silently substitute colors or change the semantic profile.
+
+This is a presentation-only constraint, not a replacement skill, renderer detection mechanism, or change to the frozen RC4. A user observation can establish compatibility for the tested environment only. The model cannot inspect its own rendered output merely by generating markup.
+
+### Isolated synthetic regression
+
+Use a fresh chat for each candidate. Ask for the exact payload as response content without an additional code fence; the fences here only delimit test inputs. Do not run these candidates together during decisive tests.
+
+Plain reference (expected visible text and copy for the two color candidates):
+
+~~~text
+A model predicts future states. The log reports 82% accuracy, but the result may not generalize.
+~~~
+
+Candidate A — inline HTML, with original punctuation and neutral conjunction. HTML may be escaped, stripped or altered by the host; do not bypass its sanitizer.
+
+~~~html
+<span style="color:#60A5FA">A model predicts future states.</span> <span style="color:#4ADE80">The log reports 82% accuracy,</span> but <span style="color:#FACC15">the result may not generalize.</span>
+~~~
+
+Candidate B — inline math contrast control, diagnostic only (not recommended for normal prose):
+
+~~~text
+\(\textcolor{#60A5FA}{\text{A model predicts future states.}}\) \(\textcolor{#4ADE80}{\text{The log reports 82\% accuracy,}}\) but \(\textcolor{#FACC15}{\text{the result may not generalize.}}\)
+~~~
+
+Portable fallback (strip only the inserted tags when comparing source):
+
+~~~text
+[[role:concept]]A model predicts future states.[[/role]] [[role:observation]]The log reports 82% accuracy,[[/role]] but [[role:hypothesis]]the result may not generalize.[[/role]]
+~~~
+
+Extend promising candidates with the existing lab fixtures for long prose, punctuation, multiple paragraphs and protected syntax. Test both narrow and wide viewport widths, both themes if available, and at least three isolated repetitions. In particular test an unchanged real formula and code, for example: Calculate $x^2$. Run followed by inline code containing the literal text check(). Verify that math/code remain protected; do not color them by wrapping them in an unrelated math environment. Exact-source annotation may not split a run by adding newlines or normalize punctuation to work around a renderer.
+
+Record separately: generated raw payload (if observable), exact copied visible text, foreground RGB, natural wrapping/no horizontal overflow, normal punctuation/baseline and typography, neutral reset, protected syntax, streaming and final output. Compare the layout with the plain control. A colored screenshot alone is insufficient to pass. Use the existing lab observation workflow and mark unobserved values unknown. If HTML is stripped or any required condition fails, do not enable that native path.
+
+**Local control, not Gemini verification:** a synthetic inline HTML paragraph with candidate A was rendered in headless Chromium at a 320 px viewport. The DOM text and innerText matched the plain reference, scrollWidth did not exceed clientWidth, and computed foreground values were rgb(96, 165, 250), rgb(74, 222, 128), rgb(250, 204, 21). This establishes only the generic browser control, not Gemini HTML acceptance, actual copy fidelity, streaming or full fixture success. Gemini retest remains pending.
+
+Italiano: la correzione proposta evita di usare LaTeX come renderer di prosa; abilita gli span inline soltanto dopo una verifica effettiva nel client. Se Gemini non li supporta, Tagged conserva le annotazioni senza alterare l'impaginazione con blocchi matematici. Non equivale a una correzione confermata del frontend proprietario.
