@@ -34,9 +34,9 @@ A response can contain definitions, findings, uncertainty, limitations and propo
 
 Use **one** distribution at a time: [Standalone](SKILL.md) contains all instructions; [Modular](skills/modular/semantic-color/SKILL.md) needs an environment that can retrieve its reference files. Their shared text has been checked; their behavioral equivalence is unproven.
 
-### RC5-dev.2 — host-rendering preview
+### RC5-dev.3 — host-rendering preview
 
-The frozen RC4 remains the default public research preview. Load **one** RC5-dev.2 candidate: [Standalone](skills/rc5/standalone/semantic-color/SKILL.md) or [Modular](skills/rc5/modular/semantic-color/SKILL.md). Ask `Apply SCS for this chat.` On identified Gemini Web, the candidate attempts the embedded experimental inline TeX profile by default on the first substantive answer, without a separate opt-in or calibration turn. If the host is unknown, identify it explicitly (e.g. `I am using Gemini Web. Apply SCS for this chat.`). Explicit mode selection, revocation of experimental permission and portable fallback remain available. This is not genuine native foreground support; exact copy, RGB, streaming and independent portability remain unverified. See [host tests](compatibility/HOST-SMOKE.md). No extra runtime or API required.
+The frozen RC4 remains the default public research preview. Choose **one** RC5-dev.3 distribution: [Gemini Web Standalone](skills/rc5/gemini-web/semantic-color/SKILL.md) for a fresh Gemini Web conversation, [general Standalone](skills/rc5/standalone/semantic-color/SKILL.md) for portable host selection, or [Modular](skills/rc5/modular/semantic-color/SKILL.md) when reference loading is supported. Ask `Apply SCS for this chat.` The Gemini Web edition embeds the intended presentation target and attempts inline TeX on the first substantive answer, without requiring the model to identify its client or a second opt-in. The general editions prefer verified native support or conservative fallback when the host is unknown. Explicit modes, revocation and failure fallback remain available. The Gemini workaround is experimental, not genuine native foreground support. Exact copy, RGB, streaming and independent portability remain unverified. See [host tests](compatibility/HOST-SMOKE.md).
 
 ### Experimental compatibility
 
