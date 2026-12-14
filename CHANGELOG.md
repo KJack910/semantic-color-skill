@@ -1,5 +1,11 @@
 # Changelog / Registro modifiche
 
+## 2.0.0-rc.5-dev.2 — Gemini Web default (development candidate)
+
+- On identified Gemini Web, attempt the calibrated inline TeX profile on initial activation by default, without a second opt-in or prior confirmation. Genuine native support retains priority; unknown hosts remain conservative. Explicit preferences, revocation, failure fallback and protected syntax remain authoritative.
+- Clarify one legend per response and keep genuine mathematics outside colored TeX. Retain the frozen RC4 distribution.
+- RC5-dev.1 selection and override sequence reported successful by the user; fresh-chat behavior of dev.2 still requires validation.
+
 ## 2.0.0-rc.5-dev.1 — Host Rendering Profiles (development candidate)
 
 - Add opt-in standalone and modular candidates, with automatic presentation selection, explicit experimental permission, environment-specific capability evidence and conservative fallback.
