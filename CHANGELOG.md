@@ -1,5 +1,10 @@
 # Changelog / Registro modifiche
 
+## 2.0.0-rc.5-dev.5 — ChatGPT native preference (development candidate)
+
+- Add a dedicated ChatGPT standalone distribution that requests genuine inline foreground styling on first activation where supported, otherwise portable fallback. No TeX substitution, invented renderer or universal capability claim.
+- User reported a positive native-color capability probe without SCS. The dedicated preset itself still requires fresh-chat validation; exact-source fidelity gate retained (#4).
+
 ## 2.0.0-rc.5-dev.4 — exact-source fidelity gate (development candidate)
 
 - After a Gemini cross-host fixture visibly changed a protected comparison operator, add a conservative per-response gate: exact-source tasks bypass experimental inline TeX and use verified lossless native or the portable fallback. Ordinary generated prose keeps the Gemini default.
