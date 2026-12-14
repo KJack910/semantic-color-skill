@@ -34,9 +34,9 @@ A response can contain definitions, findings, uncertainty, limitations and propo
 
 Use **one** distribution at a time: [Standalone](SKILL.md) contains all instructions; [Modular](skills/modular/semantic-color/SKILL.md) needs an environment that can retrieve its reference files. Their shared text has been checked; their behavioral equivalence is unproven.
 
-### RC5-dev.1 — optional host-rendering preview
+### RC5-dev.2 — host-rendering preview
 
-The frozen RC4 remains the default public research preview. To test automatic presentation selection, load **one** RC5-dev.1 candidate: [Standalone](skills/rc5/standalone/semantic-color/SKILL.md) or [Modular](skills/rc5/modular/semantic-color/SKILL.md). Ask `Apply SCS with automatic host rendering, including experimental profiles.` If you are using Gemini web and have not yet confirmed compatibility, ask `Try the Gemini inline TeX profile for this response.` The model must distinguish known native support, authorized experimental rendering and portable fallback. The Gemini workaround uses small, textsf and allowbreak; visual evidence is limited to the tested environment. Exact copy, RGB, streaming and independent portability are not established. See [host tests](compatibility/HOST-SMOKE.md). No extra runtime or API required.
+The frozen RC4 remains the default public research preview. Load **one** RC5-dev.2 candidate: [Standalone](skills/rc5/standalone/semantic-color/SKILL.md) or [Modular](skills/rc5/modular/semantic-color/SKILL.md). Ask `Apply SCS for this chat.` On identified Gemini Web, the candidate attempts the embedded experimental inline TeX profile by default on the first substantive answer, without a separate opt-in or calibration turn. If the host is unknown, identify it explicitly (e.g. `I am using Gemini Web. Apply SCS for this chat.`). Explicit mode selection, revocation of experimental permission and portable fallback remain available. This is not genuine native foreground support; exact copy, RGB, streaming and independent portability remain unverified. See [host tests](compatibility/HOST-SMOKE.md). No extra runtime or API required.
 
 ### Experimental compatibility
 
