@@ -1,0 +1,63 @@
+# SPDX-License-Identifier: GPL-3.0-only
+"""Static distribution checks; not a model or host-rendering test."""
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+RC5 = ROOT / "skills/rc5"
+S = RC5 / "standalone/semantic-color/SKILL.md"
+M = RC5 / "modular/semantic-color/SKILL.md"
+G = RC5 / "gemini-web/semantic-color/SKILL.md"
+
+class HostProfiles(unittest.TestCase):
+    def test_same_profile_in_both_distributions(self):
+        def profile(path):
+            return path.read_text(encoding="utf-8").split(
+                "### Host rendering profiles (RC5 development candidate)", 1
+            )[1].split("Opt-in native/tagged filters", 1)[0]
+        self.assertEqual(profile(S), profile(M))
+        for marker in ("auto (default)", "gemini-inline-tex", "select gemini-inline-tex by default", "No separate permission request", "permission revocation",
+                       "reliable support", "Tagged, then Audit", "response-only override",
+                       "never embed real math inside textcolor", "at most one applicable legend", "Do not infer Gemini Web merely from Gemini model identity",
+                       r"\small", r"\textsf", r"\allowbreak"):
+            self.assertIn(marker, profile(S))
+
+    def test_gemini_preset_and_tagged_delimiter(self):
+        generic = S.read_text(encoding="utf-8")
+        gemini = G.read_text(encoding="utf-8")
+        self.assertIn('version: "2.0.0-rc.5-dev.3"', gemini)
+        self.assertIn("## Distribution preset — Gemini Web (experimental)", gemini)
+        self.assertIn("even if current host identity or visual capability cannot be independently established", gemini)
+        self.assertIn("reported failure", gemini)
+        self.assertEqual(generic.split("## 1. Scope and updates", 1)[1],
+                         gemini.split("## 1. Scope and updates", 1)[1])
+        self.assertNotIn("## Distribution preset", generic)
+        for path in (S, M, G):
+            self.assertIn("Always close every run with the literal [[/role]]", path.read_text(encoding="utf-8"))
+
+    def test_frozen_semantic_sections(self):
+        for old, new in ((ROOT / "SKILL.md", S),
+                         (ROOT / "skills/modular/semantic-color/SKILL.md", M)):
+            def core(path):
+                return path.read_text(encoding="utf-8").split("## 1. Scope", 1)[1].split("## 5. Representation", 1)[0]
+            self.assertEqual(core(old), core(new))
+
+    def test_modular_references_exact(self):
+        for name in ("default-profile.md", "audit.md"):
+            original = ROOT / "skills/modular/semantic-color/references" / name
+            candidate = M.parent / "references" / name
+            self.assertEqual(original.read_bytes(), candidate.read_bytes())
+
+    def test_candidate_metadata_and_full_alignment(self):
+        standalone, modular = (p.read_text(encoding="utf-8") for p in (S, M))
+        self.assertIn('version: "2.0.0-rc.5-dev.3"', standalone)
+        self.assertIn('version: "2.0.0-rc.5-dev.3"', modular)
+        refs = M.parent / "references"
+        default = (refs / "default-profile.md").read_text(encoding="utf-8")
+        audit = (refs / "audit.md").read_text(encoding="utf-8").removeprefix("## Audit formats\n")
+        body = standalone[standalone.index("## 1. Scope"):].split("## 6. Evaluation", 1)[0].rstrip()
+        rebuilt = modular[modular.index("## 1. Scope"):].replace("## 5. Representation", default + "## 5. Representation").rstrip() + "\n" + audit.rstrip()
+        self.assertEqual(body, rebuilt)
+
+if __name__ == "__main__":
+    unittest.main()

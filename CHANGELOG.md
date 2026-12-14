@@ -1,5 +1,22 @@
 # Changelog / Registro modifiche
 
+## 2.0.0-rc.5-dev.3 — Gemini Web distribution preset (development candidate)
+
+- A fresh-chat dev.2 report selected Tagged because client identity was unknown. Add a dedicated self-contained Gemini Web edition: explicit activation selects its target presentation without host detection, while genuine known native support, explicit preferences, incompatible host, revocation and failure fallback retain priority.
+- Clarify literal Tagged closing delimiter and source-preserving fallback. Retain the general standalone/modular editions and frozen RC4; the new preset requires fresh-chat validation.
+
+## 2.0.0-rc.5-dev.2 — Gemini Web default (development candidate)
+
+- On identified Gemini Web, attempt the calibrated inline TeX profile on initial activation by default, without a second opt-in or prior confirmation. Genuine native support retains priority; unknown hosts remain conservative. Explicit preferences, revocation, failure fallback and protected syntax remain authoritative.
+- Clarify one legend per response and keep genuine mathematics outside colored TeX. Retain the frozen RC4 distribution.
+- RC5-dev.1 selection and override sequence reported successful by the user; fresh-chat behavior of dev.2 still requires validation.
+
+## 2.0.0-rc.5-dev.1 — Host Rendering Profiles (development candidate)
+
+- Add opt-in standalone and modular candidates, with automatic presentation selection, explicit experimental permission, environment-specific capability evidence and conservative fallback.
+- Incorporate the Gemini inline TeX visual workaround from PR #2 without changing semantic contracts or frozen RC4 files. Retain the RC4 default distribution and historical evidence.
+- Static distribution regression checks only; candidate model behavior and native/copy/rendering compatibility are not certified.
+
 ## 2.0.0-rc.4 — Public Research Preview
 - Align standalone and modular with RC4-dev.1: feasible correlated completions, disabled dependencies, exact-source priority over styling, reference-before-prediction review.
 - Record preliminary P03-WEB aggregate evidence and add a compact host interoperability protocol. No new empirical renderer or cross-host certification, no active license grant.
