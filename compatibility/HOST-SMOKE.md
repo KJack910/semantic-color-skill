@@ -147,3 +147,14 @@ Use Plain mode for this response only. Reproduce the following Markdown source l
 ~~~
 
 Then request newly composed prose using the active chat configuration to verify restoration. See [current compatibility status](STATUS.md) for evidence boundaries. No new browser capability is installed by the skill.
+
+
+## Claude Web follow-up — experimental shared Inline TeX
+
+The [Claude Web standalone candidate](../skills/rc5/claude/semantic-color/SKILL.md) declares the intended client and prefers claude-inline-tex for compatible generated prose; genuine native styling retains priority when reliably known. Direct probe screenshots showed visible hues and calibrated wrapping, while a malformed long expression showed literal break commands. Use separately closed textsf groups with break separators outside the groups, as in the Gemini calibration:
+
+~~~text
+$\small\textcolor{#60A5FA}{\textsf{Artificial intelligence systems}\allowbreak\ \textsf{learn representations from data.}}$
+~~~
+
+Independent short inline expressions separated by ordinary spaces also visually passed the direct test. Do not claim native support, exact RGB, clipboard fidelity or universal wrapping. In a clean Claude chat activate the dedicated candidate and request newly composed prose. Then request exact-source annotation containing code, math, links and emphasis; expect a portable fallback unless reliably lossless native rendering is supported. Request newly composed prose again; the experimental preference should resume. Document actual client evidence and any failure; do not retry a failed profile without applicable user permission. Dedicated preset regression is pending.

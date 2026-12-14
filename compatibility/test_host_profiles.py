@@ -9,6 +9,7 @@ S = RC5 / "standalone/semantic-color/SKILL.md"
 M = RC5 / "modular/semantic-color/SKILL.md"
 G = RC5 / "gemini-web/semantic-color/SKILL.md"
 C = RC5 / "chatgpt/semantic-color/SKILL.md"
+D = RC5 / "claude/semantic-color/SKILL.md"
 
 class HostProfiles(unittest.TestCase):
     def test_same_profile_in_both_distributions(self):
@@ -33,7 +34,7 @@ class HostProfiles(unittest.TestCase):
         self.assertEqual(generic.split("## 1. Scope and updates", 1)[1],
                          gemini.split("## 1. Scope and updates", 1)[1])
         self.assertNotIn("## Distribution preset", generic)
-        for path in (S, M, G, C):
+        for path in (S, M, G, C, D):
             self.assertIn("Always close every run with the literal [[/role]]", path.read_text(encoding="utf-8"))
 
     def test_chatgpt_native_preference(self):
@@ -47,10 +48,27 @@ class HostProfiles(unittest.TestCase):
         self.assertEqual(generic.split("## 1. Scope and updates", 1)[1],
                          chatgpt.split("## 1. Scope and updates", 1)[1])
 
+    def test_claude_preset_and_shared_renderer(self):
+        generic = S.read_text(encoding="utf-8")
+        claude = D.read_text(encoding="utf-8")
+        self.assertIn('version: "2.0.0-rc.5"', claude)
+        self.assertIn("## Distribution preset — Claude Web (experimental)", claude)
+        self.assertIn("selects claude-inline-tex", claude)
+        self.assertIn("Do not apply it to exact-source annotation", claude)
+        self.assertEqual(generic.split("## 1. Scope and updates", 1)[1],
+                         claude.split("## 1. Scope and updates", 1)[1])
+        for path in (S, M, G, C, D):
+            content = path.read_text(encoding="utf-8")
+            for marker in ("claude-inline-tex", "Do not infer this interface from Claude model identity alone",
+                           "Shared Inline TeX experimental presentation", "never inside a " + r"\textsf" + " argument",
+                           "For exact-source tasks, do not use gemini-inline-tex or claude-inline-tex",
+                           "Never automatically switch the ChatGPT preset to Gemini TeX or Claude TeX"):
+                self.assertIn(marker, content)
+
     def test_exact_source_gate_and_protected_syntax(self):
-        for path in (S, M, G, C):
+        for path in (S, M, G, C, D):
             text = path.read_text(encoding="utf-8")
-            gate = text.split("- Exact-source fidelity gate", 1)[1].split("- Gemini experimental presentation:", 1)[0]
+            gate = text.split("- Exact-source fidelity gate", 1)[1].split("- Shared Inline TeX experimental presentation", 1)[0]
             for marker in ("takes priority over the Gemini preset", "For exact-source tasks, do not use gemini-inline-tex",
                            "otherwise Tagged, then Audit", "does not change chat presentation preference",
                            "Protected syntax isolation", "reproduce protected substrings verbatim",
@@ -87,7 +105,7 @@ class HostProfiles(unittest.TestCase):
         self.assertEqual((ROOT / "skills/modular/semantic-color/SKILL.md").read_bytes(), M.read_bytes())
         notice = (ROOT / "SKILL-NOTICE.md").read_bytes()
         self.assertIn(b"version 2.0.0-rc.5.", notice)
-        for path in (S, M, G, C):
+        for path in (S, M, G, C, D):
             self.assertEqual(path.with_name("NOTICE.md").read_bytes(), notice)
         for name in ("default-profile.md", "audit.md"):
             self.assertEqual((ROOT / "skills/modular/semantic-color/references" / name).read_bytes(),

@@ -1,5 +1,10 @@
 # Changelog / Registro modifiche
 
+## RC5 follow-up — Claude Web rendering (unreleased candidate)
+
+- Add a dedicated Claude Web experimental preset and a host-specific claude-inline-tex profile ID sharing the existing calibrated Inline TeX implementation. Retain the Gemini profile ID, the native ChatGPT preference, and all exact-source and protected-syntax constraints.
+- Direct Claude screenshots showed six visible colors, initial malformed break markup/overflow, then successful calibrated grouped and independent formulas and mixed-role wrapping. User reported a positive SCS generation test with explicit experimental instructions. Fresh dedicated preset, exact-source fallback and restoration tests pending. No claim of native Claude support or exact RGB/clipboard fidelity.
+
 ## 2.0.0-rc.5 — Adaptive Host Rendering (Public Research Preview)
 
 - Promote the tested RC5-dev.5 presentation policy to the primary standalone and modular distributions, with dedicated Gemini Web and ChatGPT editions. Preserve the exact frozen RC4 files and keep historical RC4 pilot inputs pinned to that archive.
