@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RC5 = ROOT / "skills/rc5"
 S = RC5 / "standalone/semantic-color/SKILL.md"
 M = RC5 / "modular/semantic-color/SKILL.md"
+G = RC5 / "gemini-web/semantic-color/SKILL.md"
 
 class HostProfiles(unittest.TestCase):
     def test_same_profile_in_both_distributions(self):
@@ -20,6 +21,19 @@ class HostProfiles(unittest.TestCase):
                        "never embed real math inside textcolor", "at most one applicable legend", "Do not infer Gemini Web merely from Gemini model identity",
                        r"\small", r"\textsf", r"\allowbreak"):
             self.assertIn(marker, profile(S))
+
+    def test_gemini_preset_and_tagged_delimiter(self):
+        generic = S.read_text(encoding="utf-8")
+        gemini = G.read_text(encoding="utf-8")
+        self.assertIn('version: "2.0.0-rc.5-dev.3"', gemini)
+        self.assertIn("## Distribution preset — Gemini Web (experimental)", gemini)
+        self.assertIn("even if current host identity or visual capability cannot be independently established", gemini)
+        self.assertIn("reported failure", gemini)
+        self.assertEqual(generic.split("## 1. Scope and updates", 1)[1],
+                         gemini.split("## 1. Scope and updates", 1)[1])
+        self.assertNotIn("## Distribution preset", generic)
+        for path in (S, M, G):
+            self.assertIn("Always close every run with the literal [[/role]]", path.read_text(encoding="utf-8"))
 
     def test_frozen_semantic_sections(self):
         for old, new in ((ROOT / "SKILL.md", S),
@@ -36,8 +50,8 @@ class HostProfiles(unittest.TestCase):
 
     def test_candidate_metadata_and_full_alignment(self):
         standalone, modular = (p.read_text(encoding="utf-8") for p in (S, M))
-        self.assertIn('version: "2.0.0-rc.5-dev.2"', standalone)
-        self.assertIn('version: "2.0.0-rc.5-dev.2"', modular)
+        self.assertIn('version: "2.0.0-rc.5-dev.3"', standalone)
+        self.assertIn('version: "2.0.0-rc.5-dev.3"', modular)
         refs = M.parent / "references"
         default = (refs / "default-profile.md").read_text(encoding="utf-8")
         audit = (refs / "audit.md").read_text(encoding="utf-8").removeprefix("## Audit formats\n")
