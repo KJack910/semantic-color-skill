@@ -34,6 +34,10 @@ A response can contain definitions, findings, uncertainty, limitations and propo
 
 Use **one** distribution at a time: [Standalone](SKILL.md) contains all instructions; [Modular](skills/modular/semantic-color/SKILL.md) needs an environment that can retrieve its reference files. Their shared text has been checked; their behavioral equivalence is unproven.
 
+### RC5-dev.1 — optional host-rendering preview
+
+The frozen RC4 remains the default public research preview. To test automatic presentation selection, load **one** RC5-dev.1 candidate: [Standalone](skills/rc5/standalone/semantic-color/SKILL.md) or [Modular](skills/rc5/modular/semantic-color/SKILL.md). Ask `Apply SCS with automatic host rendering, including experimental profiles.` If you are using Gemini web and have not yet confirmed compatibility, ask `Try the Gemini inline TeX profile for this response.` The model must distinguish known native support, authorized experimental rendering and portable fallback. The Gemini workaround uses small, textsf and allowbreak; visual evidence is limited to the tested environment. Exact copy, RGB, streaming and independent portability are not established. See [host tests](compatibility/HOST-SMOKE.md). No extra runtime or API required.
+
 ### Experimental compatibility
 
 A small standalone text batch on ChatGPT, Claude and Gemini exercised Audit, Tagged and fallback. All six Tagged outputs reconstructed the source; small boundary and newline discrepancies remain. Native foreground colors, installed skills, real multi-turn expiry and modular loading were not verified. See [observed results and limits](compatibility/STATUS.md).
