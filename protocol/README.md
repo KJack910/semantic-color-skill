@@ -1,8 +1,8 @@
-# Representation protocol (RC4)
+# Representation protocol (RC5; inherited RC4 Tagged/Audit formats)
 
 [English home](../README.md) · [Italiano](../README.it.md)
 
-The authoritative definitions are in [section 5 of SKILL.md](../SKILL.md#5-representation). Do not treat this summary as a new protocol version.
+The authoritative definitions are in [section 5 of SKILL.md](../SKILL.md#5-representation). RC5 adds host presentation selection and an exact-source fidelity gate without redefining the inherited Tagged/Audit structures. Do not treat this summary as a new protocol version.
 
 - Tagged: `[[role:ID]]text[[/role]]`; ASCII ID `[A-Za-z0-9_.-]+`, nonempty, nonnested, nonoverlapping runs. Neutral and protected text unmarked. Strip inserted tags to reconstruct source exactly. Legend and notices are outside the body. Literal reserved markers or incompatible IDs require Audit, not escaping or renaming.
 - Audit: source plus ordered, contiguous, nonempty segments (empty source allows zero); primary role, secondary roles, status, protected flag, short reason and optional metadata. Applied rendered color is null in Audit; hypothetical projection is distinct. Compact Audit is explicit opt-in and uses ordered rows; concatenation reconstructs source.
@@ -18,7 +18,7 @@ Validate structure with [validate.py](../tests/structural/validate.py), not mean
 
 ## Italiano
 
-Tagged conserva il testo mediante marcatori non annidati; Audit usa segmenti ordinati e metadati. I marcatori letterali incompatibili richiedono Audit. Il validatore controlla la struttura, non il significato. La specifica RC4 resta normativa.
+Tagged conserva il testo mediante marcatori non annidati; Audit usa segmenti ordinati e metadati. I marcatori letterali incompatibili richiedono Audit. Il validatore controlla la struttura, non il significato. La specifica RC5 è normativa per la distribuzione principale; i formati Tagged/Audit ereditati da RC4 sono invariati.
 
 ## Licensing boundary
 

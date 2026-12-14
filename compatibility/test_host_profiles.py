@@ -14,7 +14,7 @@ class HostProfiles(unittest.TestCase):
     def test_same_profile_in_both_distributions(self):
         def profile(path):
             return path.read_text(encoding="utf-8").split(
-                "### Host rendering profiles (RC5 development candidate)", 1
+                "### Host rendering profiles (RC5 research preview)", 1
             )[1].split("Opt-in native/tagged filters", 1)[0]
         self.assertEqual(profile(S), profile(M))
         for marker in ("auto (default)", "gemini-inline-tex", "select gemini-inline-tex by default", "No separate permission request", "permission revocation",
@@ -26,7 +26,7 @@ class HostProfiles(unittest.TestCase):
     def test_gemini_preset_and_tagged_delimiter(self):
         generic = S.read_text(encoding="utf-8")
         gemini = G.read_text(encoding="utf-8")
-        self.assertIn('version: "2.0.0-rc.5-dev.5"', gemini)
+        self.assertIn('version: "2.0.0-rc.5"', gemini)
         self.assertIn("## Distribution preset — Gemini Web (experimental)", gemini)
         self.assertIn("even if current host identity or visual capability cannot be independently established", gemini)
         self.assertIn("reported failure", gemini)
@@ -39,7 +39,7 @@ class HostProfiles(unittest.TestCase):
     def test_chatgpt_native_preference(self):
         generic = S.read_text(encoding="utf-8")
         chatgpt = C.read_text(encoding="utf-8")
-        self.assertIn('version: "2.0.0-rc.5-dev.5"', chatgpt)
+        self.assertIn('version: "2.0.0-rc.5"', chatgpt)
         self.assertIn("## Distribution preset — ChatGPT (native preference)", chatgpt)
         self.assertIn("native presentation preference for the current chat, not a claim of native capability", chatgpt)
         self.assertIn("Never automatically switch the ChatGPT preset to Gemini TeX", chatgpt)
@@ -59,28 +59,39 @@ class HostProfiles(unittest.TestCase):
                 self.assertIn(marker, gate)
 
     def test_frozen_semantic_sections(self):
-        for old, new in ((ROOT / "SKILL.md", S),
-                         (ROOT / "skills/modular/semantic-color/SKILL.md", M)):
+        for old, new in ((ROOT / "skills/rc4/standalone/semantic-color/SKILL.md", S),
+                         (ROOT / "skills/rc4/modular/semantic-color/SKILL.md", M)):
             def core(path):
                 return path.read_text(encoding="utf-8").split("## 1. Scope", 1)[1].split("## 5. Representation", 1)[0]
             self.assertEqual(core(old), core(new))
 
     def test_modular_references_exact(self):
         for name in ("default-profile.md", "audit.md"):
-            original = ROOT / "skills/modular/semantic-color/references" / name
+            original = ROOT / "skills/rc4/modular/semantic-color/references" / name
             candidate = M.parent / "references" / name
             self.assertEqual(original.read_bytes(), candidate.read_bytes())
 
-    def test_candidate_metadata_and_full_alignment(self):
+    def test_release_metadata_and_full_alignment(self):
         standalone, modular = (p.read_text(encoding="utf-8") for p in (S, M))
-        self.assertIn('version: "2.0.0-rc.5-dev.5"', standalone)
-        self.assertIn('version: "2.0.0-rc.5-dev.5"', modular)
+        self.assertIn('version: "2.0.0-rc.5"', standalone)
+        self.assertIn('version: "2.0.0-rc.5"', modular)
         refs = M.parent / "references"
         default = (refs / "default-profile.md").read_text(encoding="utf-8")
         audit = (refs / "audit.md").read_text(encoding="utf-8").removeprefix("## Audit formats\n")
         body = standalone[standalone.index("## 1. Scope"):].split("## 6. Evaluation", 1)[0].rstrip()
         rebuilt = modular[modular.index("## 1. Scope"):].replace("## 5. Representation", default + "## 5. Representation").rstrip() + "\n" + audit.rstrip()
         self.assertEqual(body, rebuilt)
+
+    def test_primary_entrypoints_and_notices(self):
+        self.assertEqual((ROOT / "SKILL.md").read_bytes(), S.read_bytes())
+        self.assertEqual((ROOT / "skills/modular/semantic-color/SKILL.md").read_bytes(), M.read_bytes())
+        notice = (ROOT / "SKILL-NOTICE.md").read_bytes()
+        self.assertIn(b"version 2.0.0-rc.5.", notice)
+        for path in (S, M, G, C):
+            self.assertEqual(path.with_name("NOTICE.md").read_bytes(), notice)
+        for name in ("default-profile.md", "audit.md"):
+            self.assertEqual((ROOT / "skills/modular/semantic-color/references" / name).read_bytes(),
+                             (M.parent / "references" / name).read_bytes())
 
 if __name__ == "__main__":
     unittest.main()

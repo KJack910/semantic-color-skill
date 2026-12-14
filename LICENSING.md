@@ -2,7 +2,7 @@
 
 [English home](README.md) · [Italiano](README.it.md)
 
-For the authorized public distribution of SCS 2.0 RC4, the [root notice](LICENSE) and [file-level map](licensing/file-map.csv) specify the separately licensed materials. The new public grants take effect upon authorized public distribution by the rights holder, not private circulation of a candidate. The owner has attested rights and permissions and authorized C+ for cleared material. This is not independent certification of title, trademark availability, or freedom to operate.
+For the authorized public distribution of SCS 2.0 (RC4 archive and RC5 research preview), the [root notice](LICENSE) and [file-level map](licensing/file-map.csv) specify the separately licensed materials. The new public grants take effect upon authorized public distribution by the rights holder, not private circulation of a candidate. The owner has attested rights and permissions and authorized C+ for cleared material. This is not independent certification of title, trademark availability, or freedom to operate.
 
 | Component | License or treatment | Scope |
 |---|---|---|

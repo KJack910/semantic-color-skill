@@ -8,7 +8,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 def prepare():
     control=json.loads((HERE/'requests/control-no-scs.json').read_text(encoding='utf-8'))
-    skill=(ROOT/'SKILL.md').read_text(encoding='utf-8')
+    skill=(ROOT/'skills/rc4/standalone/semantic-color/SKILL.md').read_text(encoding='utf-8')
     arm=[{'id':r['id'],'messages':[{'role':'system','content':skill},*r['messages']]} for r in control]
     return control,arm
 if __name__=='__main__':
