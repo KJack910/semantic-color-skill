@@ -74,3 +74,33 @@ Record separately: generated raw payload (if observable), exact copied visible t
 **Local control, not Gemini verification:** a synthetic inline HTML paragraph with candidate A was rendered in headless Chromium at a 320 px viewport. The DOM text and innerText matched the plain reference, scrollWidth did not exceed clientWidth, and computed foreground values were rgb(96, 165, 250), rgb(74, 222, 128), rgb(250, 204, 21). This establishes only the generic browser control, not Gemini HTML acceptance, actual copy fidelity, streaming or full fixture success. Gemini retest remains pending.
 
 Italiano: la correzione proposta evita di usare LaTeX come renderer di prosa; abilita gli span inline soltanto dopo una verifica effettiva nel client. Se Gemini non li supporta, Tagged conserva le annotazioni senza alterare l'impaginazione con blocchi matematici. Non equivale a una correzione confermata del frontend proprietario.
+
+### Experimental Gemini inline TeX profile — visual workaround, opt-in only
+
+Follow-up user screenshots on 14 December 2026 show short inline math-color runs, adjacent colors and punctuation in flow, and sans-serif typography with textsf. The final same-source comparison (one reported response, screenshot 1243 × 492 pixels) shows A extending beyond the conversation column and B/C wrapping into three lines. The viewport dimensions, raw emitted payload, DOM, computed RGB, clipboard and responsive resize were not independently captured. The screenshot is not republished. This is partial visual evidence, not a native renderer certification.
+
+Same-source regression (request the following payloads as rendered responses, not as code; isolate runs in fresh chats for replication):
+
+A — continuous, observed overflow:
+
+~~~text
+$\textcolor{#60A5FA}{\textsf{Semantic classification allows artificial intelligence systems to distinguish established knowledge from experimental observations, uncertain hypotheses and methodological limitations.}}$
+~~~
+
+B — preferred candidate, groups within one formula, observed wrapping:
+
+~~~text
+$\textcolor{#60A5FA}{\textsf{Semantic classification}\allowbreak\ \textsf{allows artificial intelligence systems}\allowbreak\ \textsf{to distinguish established knowledge}\allowbreak\ \textsf{from experimental observations,}\allowbreak\ \textsf{uncertain hypotheses}\allowbreak\ \textsf{and methodological limitations.}}$
+~~~
+
+C — alternate candidate, separate inline expressions, observed wrapping:
+
+~~~text
+$\textcolor{#60A5FA}{\textsf{Semantic classification}}$ $\textcolor{#60A5FA}{\textsf{allows artificial intelligence systems}}$ $\textcolor{#60A5FA}{\textsf{to distinguish established knowledge}}$ $\textcolor{#60A5FA}{\textsf{from experimental observations,}}$ $\textcolor{#60A5FA}{\textsf{uncertain hypotheses}}$ $\textcolor{#60A5FA}{\textsf{and methodological limitations.}}$
+~~~
+
+**Optional presentation instruction**, after explicit user consent to replace the earlier no-LaTeX constraint (does not change RC4's native support requirements):
+
+> Use the experimental Gemini inline TeX presentation for this chat only. This is an explicit exception to the earlier no-LaTeX prose constraint, not a change to the semantic profile. Apply the existing role resolution first. For compatible ordinary prose only, use inline dollar-delimited textcolor with the configured HEX and textsf. Within each long semantic run, split into short word groups at existing ordinary spaces; join with allowbreak and an explicit TeX space, keeping punctuation attached to the original text. Prefer B; if B fails in this environment, try C with ordinary spaces between formulas. Do not insert source line breaks, alter role boundaries, split words, or change punctuation to fit. Keep neutral prose and protected real Markdown, math, citations, links and code out of the color formulas. Escape TeX special characters only where the rendered source can remain exact. If faithful encoding or layout is unknown for a span, preserve the original source using the compatible Tagged/Audit/Plain fallback rather than silently dropping characters. Disclose that math-based coloring is experimental, not genuine native prose styling.
+
+The TeX encoding may render spaces, Unicode and punctuation differently or expose raw math markup when copied. Do not infer copy fidelity from visual matching. A single long unbreakable word can still overflow. Repeat B/C with unchanged source while resizing the completed response to narrow and wide layouts (without regeneration); verify copied text against the plain reference; test all configured colors, neutral reset, Markdown/code/math boundaries, streaming, punctuation, special characters and both themes. Until these gates are observed, retain the earlier no-LaTeX instruction as the conservative default, and use this profile only by explicit opt-in. No change to the frozen standalone or modular skill is implied.
